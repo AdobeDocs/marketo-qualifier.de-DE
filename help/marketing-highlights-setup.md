@@ -45,7 +45,7 @@ Marketing-Highlights sind in allen Produktionsregionen verfügbar: Nordamerika, 
 Bestätigen Sie diese Voraussetzungen, bevor Sie den Flussschritt hinzufügen:
 
 * Ein Marketo-Administrator hat **[!UICONTROL Senden an Marketo Qualifier]** für Ihre Marketo Engage-Instanz in **[!UICONTROL Admin]** aktiviert.
-* Marketo Qualifier ist [ mit Salesforce oder Microsoft Dynamics 365](getting-started.md#connect-your-crm) verbunden, sodass jeder Lead dem CRM-Besitzer zugeordnet werden kann.
+* Marketo Qualifier ist [&#x200B; mit Salesforce oder Microsoft Dynamics 365](getting-started.md#connect-your-crm) verbunden, sodass jeder Lead dem CRM-Besitzer zugeordnet werden kann.
 
 >[!IMPORTANT]
 >
