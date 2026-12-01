@@ -25,29 +25,29 @@ level_v2:
 topic_v2:
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: adcfe279f38ca319589612820351c48af750bad9
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '1517'
-ht-degree: 1%
+source-wordcount: '1770'
+ht-degree: 0%
 ---
 
 # Integrationen
 
 Outlook verbinden, um E-Mails zu senden, Antworten von Interessenten zu erkennen und Meetings zu planen. Um Leads, Kontakte, Konten, Opportunities, Aktivitäten und Eigentümer für Account Qualification Agent (AQA) und ausgehende Workflows verfügbar zu machen, können Sie Adobe Marketo Qualifier auch mit Salesforce oder Microsoft Dynamics 365 verbinden. Marketo Qualifier liest CRM-Daten, kann Outreach-Aktivitäten und den Opt-out-Status zurück in das CRM schreiben und kann Outreach-Aktivitäten mit Marketo synchronisieren. Andernfalls werden CRM-Datensätze nicht geändert.
 
-In diesem Artikel wird erläutert, wie Sie Outlook verbinden, eine CRM-Verbindung verwalten, Felder zuordnen, Aktivitäten synchronisieren und E-Mail-Opt-outs konfigurieren. Informationen zum erstmaligen Verbinden eines CRM-Systems finden Sie unter [Erste Schritte](getting-started.md#connect-your-crm).
+In diesem Artikel wird erläutert, wie Sie Outlook verbinden, eine CRM-Verbindung verwalten, Felder zuordnen, Aktivitäten synchronisieren und E-Mail-Opt-outs konfigurieren. Informationen zum ersten Verbinden eines CRM-Systems finden Sie unter [Erste Schritte](getting-started.md#connect-your-crm).
 
-Um Marketo Qualifier-Einblicke und -Aktionen in Salesforce oder Microsoft Dynamics 365 verfügbar zu machen, siehe [Einrichten des CRM-Plug-ins](crm-plugin-setup.md).
+Um Marketo Qualifier-Einblicke und -Aktionen in Salesforce oder Microsoft Dynamics 365 verfügbar zu machen, lesen Sie [Einrichten des CRM-Plug-ins](crm-plugin-setup.md).
 
 >[!IMPORTANT]
 >
->Die Outlook-Verbindung erfolgt pro Vertreter. Die CRM- und Compliance-Einstellungen, die weiter unten in diesem Artikel beschrieben werden, gelten für die gesamte Organisation. Um auf diese organisationsweiten Einstellungen zuzugreifen, müssen Sie der `Marketo Qualifier` und `Marketo Qualifier Admins` Benutzergruppen angehören. Standardbenutzer können die konfigurierten CRM-Daten und -Filter verwenden, aber die Einstellungen nicht ändern.
+>Die Outlook-Verbindung erfolgt pro Vertreter. Die CRM- und Compliance-Einstellungen, die weiter unten in diesem Artikel beschrieben werden, gelten für die gesamte Organisation. Um auf diese organisationsweiten Einstellungen zuzugreifen, müssen Sie den Benutzergruppen `Marketo Qualifier` und `Marketo Qualifier Admins` angehören. Standardbenutzer können die konfigurierten CRM-Daten und -Filter verwenden, aber die Einstellungen nicht ändern.
 
 ## Outlook verbinden
 
 Jeder Mitarbeiter verbindet sein eigenes Outlook-Konto:
 
-1. Wählen Sie **[!UICONTROL Outlook verbinden]**.
+1. **[!UICONTROL Outlook verbinden]** auswählen.
 1. Melden Sie sich mit Ihrem Microsoft-Konto an.
 1. Überprüfen und genehmigen Sie den angeforderten Zugriff.
 
@@ -73,30 +73,30 @@ Marketo Qualifier liest nur Antworten auf gesendete E-Mails, nicht den Rest Ihre
 
 ## CRM-Einstellungen öffnen
 
-Erweitern Sie in der linken Navigation **[!UICONTROL Administration]** und wählen Sie **[!UICONTROL Admin-Einstellungen]** aus. Die Einstellungen sind in zwei Gruppen unterteilt:
+Erweitern Sie in der linken Navigation **[!UICONTROL Administration]** und wählen Sie **[!UICONTROL Admin-Einstellungen]**. Die Einstellungen sind in zwei Gruppen unterteilt:
 
 | Gruppe | Elemente |
 | --- | --- |
-| **[!UICONTROL Integrationen]** | **[!UICONTROL CRM-Verbindungen]**, **[!UICONTROL Knowledge Center]** |
+| **[!UICONTROL Integrationen]** | **[!UICONTROL CRM-Verbindungen]**, **[!UICONTROL Wissenszentrum]** |
 | **[!UICONTROL Compliance]** | **[!UICONTROL E-Mail-Einstellungen]** |
 
-Informationen zum Knowledge Center finden Sie unter [Erstellen eines Knowledge Center-Playbooks](admin-settings.md#knowledge-center).
+Für das Wissenszentrum, siehe [Erstellen eines Wissenscenter-Playbooks](admin-settings.md#knowledge-center).
 
 ## CRM-Verbindungen verwalten
 
-Wählen Sie **[!UICONTROL CRM-Verbindungen]** aus. Die Seite enthält Karten für **[!UICONTROL Salesforce]** **[!UICONTROL Microsoft]** (Microsoft Dynamics 365). Jede Karte zeigt einen der folgenden Status an:
+**[!UICONTROL CRM-Verbindungen auswählen]**. Die Seite enthält Karten für **[!UICONTROL Salesforce]** und **[!UICONTROL Microsoft]** (Microsoft Dynamics 365). Jede Karte zeigt einen der folgenden Status an:
 
 | Status | Bedeutung |
 | --- | --- |
 | **[!UICONTROL Verbunden]** | Die Verbindung ist aktiv und authentifiziert. |
 | **[!UICONTROL Nicht aktiv]** | Für dieses CRM ist keine Verbindung konfiguriert. |
-| **[!UICONTROL Berechtigungen erforderlich]** | Die Verbindung ist authentifiziert, aber erforderliche Bereiche fehlen. Die Karte listet die fehlenden Bereiche auf. |
+| **[!UICONTROL Erforderliche Berechtigungen]** | Die Verbindung ist authentifiziert, aber erforderliche Bereiche fehlen. Die Karte listet die fehlenden Bereiche auf. |
 
 >[!NOTE]
 >
 >Es kann immer nur ein CRM aktiv sein. Wenn ein CRM verbunden ist, ist die andere Karte deaktiviert. Trennen Sie das aktive CRM, bevor Sie ein anderes verbinden.
 
-Eine nicht konfigurierte Karte zeigt **[!UICONTROL Verbinden]**. Eine konfigurierte Karte zeigt **[!UICONTROL Verwalten]** und ein **[!UICONTROL Mehr]**-Menü mit **[!UICONTROL Konfiguration bearbeiten]** und **[!UICONTROL Trennen]**.
+Eine nicht konfigurierte Karte zeigt **[!UICONTROL Verbinden]**. Eine konfigurierte Karte zeigt **[!UICONTROL Verwalten]** und ein Menü **[!UICONTROL Mehr]** mit **[!UICONTROL Konfiguration bearbeiten]** und **[!UICONTROL Trennen]**.
 
 ### Verbinden oder Bearbeiten einer Verbindung
 
@@ -107,17 +107,17 @@ Eine nicht konfigurierte Karte zeigt **[!UICONTROL Verbinden]**. Eine konfigurie
 
    >[!TAB Salesforce]
 
-   Geben Sie **[!UICONTROL Client-ID (Consumer Key)]**, **[!UICONTROL Instanz-URL]** und **[!UICONTROL Client Secret]** ein. Verwenden Sie das Formular für die kanonische Instanz-URL `https://{{mydomain}}.my.salesforce.com`.
+   Geben Sie die **[!UICONTROL Client-ID (Consumer Key)]**, die **[!UICONTROL Instanz-URL]** und das **[!UICONTROL Client-Geheimnis]** ein. Verwenden Sie das URL-Formular der kanonischen Instanz `https://{{mydomain}}.my.salesforce.com`.
 
    ![Salesforce-Anmeldeinformationen](assets/crm-salesforce-config.png){width="800" zoomable="yes"}
 
    >[!TAB Microsoft Dynamics]
 
-   Geben Sie **[!UICONTROL Client-ID (Consumer Key)]**, **[!UICONTROL Mandanten-ID]**, **[!UICONTROL Microsoft Dynamics-Instanz-]** und **[!UICONTROL Client Secret]** ein. Verwenden Sie das Formular für die kanonische Instanz-URL `https://{{mydomain}}.crm.dynamics.com`.
+   Geben Sie die **[!UICONTROL Client-ID (Consumer Key)]**, die **[!UICONTROL Mandanten-ID]**, die **[!UICONTROL Microsoft Dynamics-Instanz-URL]** und das **[!UICONTROL Client-Geheimnis]** ein. Verwenden Sie das URL-Formular der kanonischen Instanz `https://{{mydomain}}.crm.dynamics.com`.
 
    >[!ENDTABS]
 
-1. Wählen Sie **[!UICONTROL Verbinden]** (oder **[!UICONTROL Speichern]** beim Bearbeiten) aus.
+1. Wählen Sie **[!UICONTROL Verbinden]** aus (oder **[!UICONTROL Speichern]** beim Bearbeiten).
 
 Wenn Marketo Qualifier die Anmeldeinformationen ablehnt, identifiziert es die Ursache, z. B. ungültige oder abgelaufene Anmeldeinformationen, fehlende Berechtigungen oder einen nicht erkannten Dynamics-Mandanten. Korrigieren Sie den Wert und versuchen Sie es erneut.
 
@@ -127,8 +127,8 @@ Wenn Marketo Qualifier die Anmeldeinformationen ablehnt, identifiziert es die Ur
 
 ### Verbindung trennen
 
-1. Wählen Sie auf der verbundenen CRM-Karte **[!UICONTROL Mehr]** > **[!UICONTROL Verbindung trennen]** aus.
-1. Überprüfen Sie die Warnung. Wählen Sie zur Bestätigung **[!UICONTROL Trennen]** aus.
+1. Wählen Sie auf der Karte Verbundenes CRM die Option **[!UICONTROL Mehr]** > **[!UICONTROL Verbindung trennen]** aus.
+1. Überprüfen Sie die Warnung. Wählen Sie zur Bestätigung **[!UICONTROL Verbindung trennen]** aus.
 
 >[!WARNING]
 >
@@ -141,40 +141,56 @@ Eingehende Zuordnungen steuern, welche CRM-Felder Marketo Qualifier importiert u
 ![Eingehende Zuordnung](assets/crm-conn-salesforce.png){width="800" zoomable="yes"}
 
 1. Wählen Sie auf der verbundenen CRM-Karte **[!UICONTROL Verwalten]** aus.
-1. Wählen Sie auf der Registerkarte **[!UICONTROL Eingehende]**&quot; die Option **[!UICONTROL Abschnitt hinzufügen]** aus.
+1. Wählen Sie auf der Registerkarte **[!UICONTROL Eingehende Zuordnung]** die Option **[!UICONTROL Abschnitt hinzufügen]**.
 
    ![Abschnitt hinzufügen](assets/crm-add-section.png){width="800" zoomable="yes"}
 
-1. Wählen **im Schritt** Auswählen“ den Entitätstyp aus und klicken Sie dann auf **[!UICONTROL Weiter]**:
+1. Wählen Sie im Schritt **Abschnitt auswählen** den Entitätstyp aus und klicken Sie dann auf **[!UICONTROL Weiter]**:
 
    | Entität | Wo die zugehörigen Felder angezeigt werden |
    | --- | --- |
-   | **[!UICONTROL Interessenten]** | Die **[!UICONTROL Person]** eines Interessenten. |
-   | **[!UICONTROL Kontakte]** | Der Kontaktdatensatz. |
+   | **[!UICONTROL Interessenten]** | Die Registerkarte **[!UICONTROL Person]** eines Interessenten. |
+   | **[!UICONTROL Kontakte]** | Der Kontaktdatensatz. Zugeordnete Kontaktfelder können auch als Spalten in der Liste **[!UICONTROL Leads]** angezeigt werden. |
    | **[!UICONTROL Konten]** | Die Registerkarte **[!UICONTROL Konto]**. Siehe [Konten](accounts.md). |
    | **[!UICONTROL Opportunities]** | Die Opportunity-Details des Kontos. |
 
-1. Geben Sie einen **[!UICONTROL Abschnittsnamen“]** eine optionale **[!UICONTROL Beschreibung]** ein. Klicken Sie dann auf **[!UICONTROL Weiter]**.
-1. Suchen Sie im Schritt **[!UICONTROL Feld hinzufügen]** nach CRM-Feldern und wählen Sie diese aus, um sie zu importieren. Um fortzufahren, klicken Sie auf **[!UICONTROL Weiter]**. Jedes Feld zeigt seinen **[!UICONTROL Anzeigenamen]**, **[!UICONTROL Feldname]** und **[!UICONTROL Datentyp]**.
-1. Aktivieren Sie für **&#x200B;**, **[!UICONTROL Kontakte]**, **[!UICONTROL Konten]** und **[!UICONTROL Opportunities]** für jedes Feld **[!UICONTROL Filterable]**, das die Repräsentanten auf der [prospects](prospects.md#filter-and-find-prospects)-Liste oder beim [Outbound Workflow-Targeting](outbound-workflows.md#step-2-configure-targeting-filters) benötigen.
+1. Geben Sie einen **[!UICONTROL Abschnittsnamen]** und eine optionale **[!UICONTROL Beschreibung]** ein. Wählen Sie dann **[!UICONTROL Weiter]** aus.
+1. Suchen Sie im Schritt **[!UICONTROL Feld hinzufügen]** nach CRM-Feldern und wählen Sie diese aus, um sie zu importieren. Wählen Sie dann **[!UICONTROL Weiter]** aus, um fortzufahren. Jedes Feld zeigt seinen **[!UICONTROL Anzeigenamen]**, **[!UICONTROL Feldnamen]** und **[!UICONTROL Datentyp]** an.
+1. Für die Abschnitte **[!UICONTROL Interessenten]**, **[!UICONTROL Kontakte]**, **[!UICONTROL Konten]** und **[!UICONTROL Opportunities]** aktivieren Sie **[!UICONTROL Filternfähig]** für jedes Feld, das Repräsentanten in der Liste [Interessenten](prospects.md#filter-and-find-prospects) oder beim [Outbound-Workflow-Targeting benötigen](outbound-workflows.md#step-2-configure-targeting-filters).
 
-   Ein Feld kann nicht als filterbar festgelegt werden, wenn sein Datentyp keine Filterung unterstützt oder wenn es bereits in einem anderen Abschnitt verwendet wird.
+   Zu den unterstützten Typen gehören Felder, die mit einem anderen CRM-Datensatz verknüpft sind, z. B. „Inhaber“, „Erstellt von“, „Kampagne“ oder „Übergeordnetes Konto“, und Zahlenfelder, z. B. „Nein“. der Mitarbeiter. Ein Feld kann nicht als filterbar festgelegt werden, wenn sein Datentyp keine Filterung unterstützt oder wenn es bereits in einem anderen Abschnitt verwendet wird.
 
    Mit filterbaren Kontofeldern können Kundenbetreuer Kontakte nach den Attributen ihres jeweiligen Kontos filtern, z. B. Branche, Region oder Kontotyp. Sie können Konto-, Kontakt- und Opportunity-Filter kombinieren, um zu definieren, welche Kontakte für einen ausgehenden Workflow infrage kommen. Die Filterung von Kontofeldern ist für Salesforce und Microsoft Dynamics 365 verfügbar.
 
-   In **[!UICONTROL Meine Opportunity-Kontakte]** werden filterbare Opportunity-Felder als separate Spalten mit Bezeichnungen wie &quot;**[!UICONTROL (Opportunity)]** angezeigt. Das Suffix unterscheidet Opportunity-Attribute von Feldern des zugehörigen Kontakts.
+   Filterbare Kontakt- und Kontofelder sind auch in der Liste **[!UICONTROL Leads]** verfügbar. Vertreter können diese Felder mit Lead-Filtern kombinieren, um Leads anhand von Details ihres verknüpften Kontakts und Kontos zu finden. Dieselben Feldzuordnungen unterstützen sowohl die Lead- als auch die Kontaktliste.
 
-1. Bestätigen Sie **[!UICONTROL Schritt]** Vorschau“ Ihre Auswahl und wählen Sie &quot;**[!UICONTROL &quot;]**.
+   In **[!UICONTROL Meine Opportunity-Kontakte]** werden filterbare Opportunity-Felder als separate Spalten mit Bezeichnungen wie **[!UICONTROL Phase (Opportunity)]** angezeigt. Das Suffix unterscheidet Opportunity-Attribute von Feldern des zugehörigen Kontakts.
 
-Um einen Abschnitt später zu ändern, wählen **[!UICONTROL auf]** Abschnittskarte die Option „Bearbeiten“ aus. Um einen Abschnitt zu entfernen, klicken **[!UICONTROL auf]** Abschnittskarte auf „Entfernen“. Um ein einzelnes Feld zu entfernen, wählen Sie die Löschaktion in der Zeile Feld aus. Bestätigen Sie jede Entfernung.
+1. Bestätigen Sie Ihre Auswahl im Schritt **[!UICONTROL Vorschau]** und wählen Sie **[!UICONTROL Hinzufügen]** aus.
+
+Felder, die mit einem anderen CRM-Datensatz verknüpft sind, zeigen den Namen des verknüpften Datensatzes in Interessentenlisten, auf Seiten potenzieller Kunden und in CRM-Personalisierungs-Token in E-Mails an.
+
+Um einen Abschnitt später zu ändern, wählen Sie **[!UICONTROL Bearbeiten]** auf der Abschnittskarte aus. Um einen Abschnitt zu entfernen, wählen Sie **[!UICONTROL Entfernen]** auf der Abschnittskarte aus. Um ein einzelnes Feld zu entfernen, wählen Sie die Löschaktion in der Zeile Feld aus. Bestätigen Sie jede Entfernung.
 
 ## Aktivitätssynchronisierung konfigurieren (ausgehende Zuordnung) {#configure-activity-sync-outbound-mapping}
 
-Die Aktivitätssynchronisierung schreibt Outreach-Aktivitäten von Marketo Qualifier in Ihr CRM und Marketo. Die Aktivitäten „Gesendet“, „Geöffnet“, „Klickt“ und „Antwort“ enthalten den Namen des ausgehenden Workflows. Vertriebsmitarbeiter können die Aktivitäten im CRM sehen, während Marketing-Teams die Marketo-Aktivitäten in den Timelines für Lead-Bewertung und Interaktion verwenden können.
+Aktivitätssynchronisierung schreibt Marketo Qualifier-Outreach-Aktivitäten in Ihr CRM und [!DNL Marketo Engage]. Die Aktivitäten „Gesendet“, „Geöffnet“, „Klickt“ und „Antwort“ enthalten den Namen des ausgehenden Workflows. Gebuchte Meetings, LinkedInMails und Telefonanrufe aus ausgehenden Workflows werden ebenfalls im **[!UICONTROL Aktivitätsprotokoll]** der entsprechenden Person in Marketo Engage aufgezeichnet:
+
+| Aktivität | Zeitpunkt der Aufzeichnung |
+| --- | --- |
+| **[!UICONTROL Sales Meeting gebucht]** | Ein potenzieller Kunde bucht ein Meeting über den Buchungslink eines Vertreters. |
+| **[!UICONTROL Sales LinkedIn-Aktivität]** | Ein Mitarbeiter markiert den Abschluss einer LinkedInMail-Aufgabe. |
+| **[!UICONTROL Telefonanruf beim Verkauf]** | Ein Mitarbeiter markiert den Abschluss einer Telefonanrufaufgabe. |
+
+Zu diesen Verkaufsaktivitäten gehören der Name des ausgehenden Workflows, der Vertreter und Details wie die Besprechungszeit, der InMail-Inhalt oder Anrufnotizen. Sie werden automatisch im Hintergrund aufgezeichnet, ohne zusätzliche Maßnahmen für die Mitarbeiter, und sind in allen Produktionsregionen verfügbar: Nordamerika, EMEA und Australien.
+
+Marketing-Experten können die Aktivitäten in Smart List-Triggern und -Filtern, Kampagnen, Bewertungen und Berichten verwenden. Verwenden Sie beispielsweise den Filter **[!UICONTROL Gebuchte Verkaufsbesprechung]**, um Personen zu finden, die in den letzten 30 Tagen eine Verkaufsbesprechung über einen bestimmten ausgehenden Workflow gebucht haben. Meeting-Aktivitäten haben auch einen **[!UICONTROL Trigger für Verkaufstreffen über Bücher]** und einen **[!UICONTROL Filter für nicht gebuchte Verkaufstreffen über Bücher]**.
+
+So konfigurieren Sie die Aktivitätssynchronisierung:
 
 1. Wählen Sie auf der verbundenen CRM-Karte **[!UICONTROL Verwalten]** aus.
-1. Öffnen Sie die Registerkarte **[!UICONTROL Ausgehende Zuordnung]** .
-1. Aktivieren Sie **[!UICONTROL Aktivitätssynchronisierung]**. Die Einstellung wird sofort gespeichert.
+1. Öffnen Sie die Registerkarte **[!UICONTROL Ausgehende Zuordnung]**.
+1. **[!UICONTROL Aktivitätssynchronisierung aktivieren]**. Die Einstellung wird sofort gespeichert.
 
 Wenn die Aktivitätssynchronisierung deaktiviert ist, verwendet Marketo Qualifier weiterhin eingehende CRM-Daten, synchronisiert jedoch keine Outreach-Aktivitäten mit dem CRM oder Marketo.
 
@@ -184,9 +200,9 @@ Wenn die Aktivitätssynchronisierung deaktiviert ist, verwendet Marketo Qualifie
 
 ## Einrichten von Marketing-Highlights {#turn-on-marketo-engagement-filtering}
 
-Mit den Marketing-Highlights können Mitarbeiter Interessenten anhand ihrer Live-[!DNL Marketo]-Interaktionen wie E-Mail-Öffnungen und -Klicks finden und priorisieren. Siehe [Filtern nach Marketing-Highlights](prospects.md#filter-by-marketing-highlights).
+Mit den Marketing-Highlights können Mitarbeiter Interessenten anhand ihrer Live-[!DNL Marketo]-Interaktion suchen und priorisieren, z. B. Öffnungen und Klicks von E-Mails. Siehe [Filtern nach Marketing-Highlights](prospects.md#filter-by-marketing-highlights).
 
-Fügen Sie den **[!UICONTROL An Marketo Qualifier senden]** Flussschritt einer Smart Campaign des Typs Trigger oder Batch hinzu, [!DNL Marketo Engage] qualifizierte Leads ohne zu konfigurierende Webhook- oder API-Anmeldeinformationen zu senden. Unter [Einrichten von Marketing-Highlights](marketing-highlights-setup.md) finden Sie Voraussetzungen und Schritte.
+Fügen Sie den Flussschritt **[!UICONTROL An Marketo Qualifier senden]** einer Trigger- oder Batch-Smart-Kampagne in [!DNL Marketo Engage] hinzu, um qualifizierte Leads ohne zu konfigurierende Webhook- oder API-Anmeldeinformationen zu senden. Siehe [Einrichten von Marketing-Highlights](marketing-highlights-setup.md) für Voraussetzungen und Schritte.
 
 Marketing-Highlights sind in allen Produktionsregionen verfügbar: Nordamerika, EMEA und Australien.
 
@@ -194,10 +210,10 @@ Marketing-Highlights sind in allen Produktionsregionen verfügbar: Nordamerika, 
 
 Mit der Opt-out-Einstellung wird an jede ausgehende E-Mail eine Fußzeile zur Abmeldung angehängt. Standardbenutzer können sie für eine einzelne E-Mail nicht deaktivieren.
 
-1. Erweitern Sie in der linken Navigation **[!UICONTROL Administration]** und wählen Sie **[!UICONTROL Admin-Einstellungen]** aus.
-1. Wählen Sie **[!UICONTROL E-Mail]** Einstellungen unter **[!UICONTROL Compliance]** aus.
-1. Aktivieren Sie **[!UICONTROL Ausschluss-Link in jeder E-Mail]**.
-1. Geben **[!UICONTROL in der Opt]** out-Nachrichtenvorlage den Fußzeilentext ein. Schließen Sie das `{opt_out_link}`-Token ein, in dem der anklickbare Abmelde-Link angezeigt werden soll.
+1. Erweitern Sie in der linken Navigation **[!UICONTROL Administration]** und wählen Sie **[!UICONTROL Admin-Einstellungen]**.
+1. Wählen Sie **[!UICONTROL E-Mail-Einstellungen]** unter **[!UICONTROL Konformität]** aus.
+1. **[!UICONTROL Ausschluss-Link in jede E-Mail einschließen]**.
+1. Geben Sie in der **[!UICONTROL Opt-out-Nachrichtenvorlage]** den Fußzeilentext ein. Schließen Sie das Token `{opt_out_link}` ein, in dem der anklickbare Abmelde-Link angezeigt werden soll.
 
    Beispiel: `If you'd prefer not to receive these emails, you can {opt_out_link}.`
 
@@ -209,8 +225,8 @@ Wenn ein Interessent den Link auswählt, sendet Marketo Qualifier keine E-Mails 
 
 Marketo Qualifier liest die erforderlichen CRM-Entitäten und schreibt nur einen definierten Datensatz zurück:
 
-* **Lesen** - Benutzer, Kontakte, Besitzerzuordnungen, Leads, Konten, Chancen und Aktivitäten.
-* **Write** - Protokollierte Outreach-Aktivitäten (wenn [Aktivitätssynchronisierung](#configure-activity-sync-outbound-mapping) aktiviert ist) und Abmeldestatus.
+* **Lesen**: Benutzer, Kontakte, Besitzerzuordnungen, Leads, Konten, Chancen und Aktivitäten.
+* **Schreiben** - Protokollierte Outreach-Aktivitäten (wenn [Aktivitätssynchronisierung](#configure-activity-sync-outbound-mapping) aktiviert ist) und Opt-out-Status.
 
 Ihr CRM-Administrator bereitet den API-Zugriff in Salesforce oder Dynamics vor. Ein Marketo Qualifier-Administrator verbindet dann das CRM, ordnet eingehende Felder zu und entscheidet, ob die Aktivitäten synchronisiert werden sollen. Für die erstmalige Verbindung ist ein schreibgeschützter Zugriff erforderlich. Aktivitätssynchronisierung und Opt-out-Writeback erfordern den entsprechenden Schreibzugriff.
 

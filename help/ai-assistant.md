@@ -1,6 +1,6 @@
 ---
 title: KI-Chat verwenden
-description: Erfahren Sie, wie Sie den KI-Chat verwenden können, [!DNL Adobe Marketo Qualifier] Konten zu recherchieren, Kontakte zu entwerfen und Antworten auf der Grundlage Ihrer CRM-, Interaktions- und Wissenscenter-Daten zu erhalten.
+description: Erfahren Sie, wie Sie den KI-Chat in [!DNL Adobe Marketo Qualifier] verwenden, um Konten zu recherchieren, Kontakte zu entwerfen und Antworten auf der Grundlage Ihrer CRM-, Interaktions- und Wissenscenter-Daten zu erhalten.
 feature: Agentic AI, Sales Insights, Account Journeys
 role: User
 TQID: 'https://experienceleague.adobe.com/LHCHAk0rsNwLsKFhKMlHaLL7xkkCEAKFNDMEonb2TdQ'
@@ -22,21 +22,21 @@ level_v2:
 topic_v2:
   - id: bbbea26f-9621-49eb-9ab8-e06fb3bbce8c
     internal-label: Artificial intelligence
-source-git-commit: ab54d20ccc80d88c3592d89c9f43feeb062ed82c
+source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
 workflow-type: tm+mt
-source-wordcount: '754'
+source-wordcount: '738'
 ht-degree: 1%
 ---
 
 # KI-Chat
 
-Der KI-Chat beantwortet Fragen in natürlicher Sprache basierend auf Ihrem Verkaufskontext. Nutzen Sie sie, um ein Konto zu recherchieren, sich auf einen Anruf vorzubereiten, Kontakte zu entwerfen und Ihre Arbeit zu priorisieren, ohne [!DNL Adobe Marketo Qualifier] verlassen zu müssen.
+Der KI-Chat beantwortet Fragen in natürlicher Sprache basierend auf Ihrem Verkaufskontext. Verwenden Sie sie, um ein Konto zu recherchieren, sich auf einen Anruf vorzubereiten, Kontakte zu entwerfen und Ihre Arbeit zu priorisieren, ohne [!DNL Adobe Marketo Qualifier] verlassen zu müssen.
 
 ![KI-Chat-Schaltfläche](assets/ai-chat.png){width="800" zoomable="yes"}
 
 ## KI-Chat öffnen
 
-Um das Chat-Panel zu öffnen, wählen Sie die unverankerte Schaltfläche **[!UICONTROL AI-Chat]** aus. Das Bedienfeld wird neben der aktuellen Seite geöffnet, sodass Sie einen Interessenten, ein Konto oder einen ausgehenden Workflow anzeigen können. Um die Größe des Bedienfelds zu ändern, ziehen Sie seine Kante. Um das Bedienfeld zu schließen, wählen Sie erneut **[!UICONTROL AI-]**) aus.
+Um das Chat-Bedienfeld zu öffnen, klicken Sie auf die Schaltfläche für den unverankerten **[!UICONTROL AI-Chat]**. Das Bedienfeld wird neben der aktuellen Seite geöffnet, sodass Sie einen Interessenten, ein Konto oder einen ausgehenden Workflow anzeigen können. Um die Größe des Bedienfelds zu ändern, ziehen Sie seine Kante. Um das Bedienfeld zu schließen, wählen Sie erneut **[!UICONTROL AI-Chat]**.
 
 >[!NOTE]
 >
@@ -46,7 +46,7 @@ Um das Chat-Panel zu öffnen, wählen Sie die unverankerte Schaltfläche **[!UIC
 
 Der KI-Chat kann die folgenden Quellen verwenden:
 
-* Das Playbook Ihres Unternehmens im [Knowledge Center](admin-settings.md#knowledge-center).
+* Das Playbook Ihres Unternehmens im [Wissenszentrum](admin-settings.md#knowledge-center).
 * Ihr verbundenes CRM, einschließlich Leads, Kontakte, Konten, Chancen und Aktivitäten.
 * [!DNL Marketo] Aktivitäts- und Interaktionsdaten
 * Kundenanalyse und aktuelle Nachrichten, die von der Account Qualification Agent gesammelt wurden.
@@ -56,17 +56,17 @@ Der KI-Chat kann die folgenden Quellen verwenden:
 
 Verwenden Sie den KI-Chat für diese Arten von Aufgaben:
 
-* **Recherche und Zusammenfassung**: Fragen Sie nach einer Zusammenfassung eines Kontos, einer Einkaufsgruppe oder des letzten Engagements eines Interessenten.
-* **Build-Positionierung**: Bitten Sie den Assistenten, Ihre Lösung vor einem Meeting für ein bestimmtes Konto zu positionieren.
-* **Reichweite entwerfen und verfeinern**: Bitten Sie sie, eine E-Mail zu schreiben oder neu zu schreiben. Geben Sie den Ton, die Länge und die Sprache an und ob Emojis einbezogen werden sollen.
-* **Empfehlungen abrufen**: Fragen Sie, welche Interessenten oder Konten priorisiert werden sollen, oder fordern Sie ein Ziel oder eine Kadenz für einen neuen ausgehenden Workflow an.
+* **Recherchieren und zusammenfassen**: Fragen Sie nach einer Zusammenfassung eines Kontos, einer Einkaufsgruppe oder des letzten Engagements eines Interessenten.
+* **Positionierung aufbauen**: Bitten Sie den Assistenten, Ihre Lösung vor einem Meeting für ein bestimmtes Konto zu positionieren.
+* **Kontaktaufnahme entwerfen und verfeinern**: Bitten Sie sie, eine E-Mail zu schreiben oder neu zu schreiben. Geben Sie den Ton, die Länge und die Sprache an und ob Emojis einbezogen werden sollen.
+* **Empfehlungen abrufen**: Fragen Sie, welche Interessenten oder Konten Sie priorisieren möchten, oder fordern Sie ein Ziel oder eine Kadenz für einen neuen ausgehenden Workflow an.
 * **Kontaktdaten suchen**: Bitten Sie den Assistenten, einen potenziellen Kunden mit weiteren Kontakt- und Hintergrundinformationen anzureichern.
 
 ## Ask AI Chat über Ihre verbundenen Daten hinweg
 
-Der KI-Chat kann Fragen in Ihren [!DNL Marketo Qualifier]-, CRM-, [!DNL Marketo]-, [!DNL Marketo Optimizer]- und Unternehmensdaten beantworten. Stellen Sie eine Frage in einfacher Sprache, um Informationen nachzuschlagen oder den Kontext abzurufen. Diese Connected-Data-Lookups lesen und berichten über Ihre Daten. Sie erstellen, bearbeiten oder starten keine Programme oder Kampagnen.
+Der KI-Chat kann Fragen zu Ihren [!DNL Marketo Qualifier]-, CRM-, [!DNL Marketo]-, [!DNL Marketo Optimizer]- und Unternehmensdaten beantworten. Frage stellen, um Informationen nachzuschlagen oder Kontext abzurufen. Diese Connected-Data-Lookups lesen und berichten über Ihre Daten. Sie erstellen, bearbeiten oder starten keine Programme oder Kampagnen.
 
-Im Folgenden finden Sie einige Beispielaufforderungen. Je genauer Sie Ihre Eingabeaufforderung anzeigen, desto zielgerichteter sind die Ergebnisse.
+Im Folgenden finden Sie einige Beispielaufforderungen. Je genauer Ihre Eingabeaufforderung ist, desto zielgerichteter sind die Ergebnisse.
 
 Interessenten und Kunden:
 
@@ -94,7 +94,7 @@ CRM:
 * „Meine intelligenten Kampagnen durchsuchen.“
 * „Rufen Sie die Smart-Liste mit dem Namen „Acquired“ ab.“
 * „Durchsuchen Sie meine Programme oder rufen Sie ein Programm mit Namen ab.“
-* „Liste [!DNL Marketo] Aktivitätstypen.“
+* „Listet [!DNL Marketo] Aktivitätstypen auf.“
 
 [!DNL Adobe Journey Optimizer B2B Edition]:
 
@@ -113,12 +113,12 @@ Informationen zum Unternehmen:
 ### Derzeitiger Umfang und Einschränkungen
 
 * Connected-Data-Lookups lesen Ihre Daten und erstellen Berichte dazu. Sie erstellen kein Programm, starten keine Kampagne oder bearbeiten keinen CRM-Datensatz.
-* In [Smart Audience (Beta)](smart-audience.md) unterstützt der Chat Aktionen in der Audience-Liste, einschließlich des Speicherns einer Liste, des Hinzufügens von Informationsspalten, des Filterns und Priorisierens von Konten und Leads und des Hinzufügens ausgewählter Leads zu einem bestehenden ausgehenden Workflow. Dies schreibt nicht in das CRM oder ersetzt E-Mail-Überprüfung und -Genehmigung.
-* Der KI-Chat sucht nach Informationen; er ist kein Reporting-Tool. Es werden keine Analysen oder Trends im [!DNL Marketo]-Stil im Zeitverlauf erstellt, wie z. B. der E-Mail-Status für das Quartal oder eine Liste der Leads, die in den letzten 10 Tagen erstellt wurden. Verwenden Sie native [!DNL Marketo] für diese Aufgaben.
+* In [Smart Audience (Beta)](smart-audience.md) unterstützt der Chat Aktionen in der Audience-Liste, z. B. das Speichern, Filtern und Hinzufügen von Leads zu einem bestehenden ausgehenden Workflow. Diese Aktion schreibt nicht in das CRM oder ersetzt E-Mail-Überprüfung und -Genehmigung.
+* Der KI-Chat sucht nach Informationen; er ist kein Reporting-Tool. Es werden keine Analysen oder Trends im Stil von [!DNL Marketo] im Zeitverlauf erstellt, wie z. B. der E-Mail-Status für das Quartal oder eine Liste der Leads, die in den letzten 10 Tagen erstellt wurden. Verwenden Sie die native Berichterstellung von [!DNL Marketo] für diese Aufgaben.
 
-## Grundlegende Antworten in Ihrem Playbook
+## Antworten auf Ihr Playbook basieren
 
-Wenn Sie Ihr [Wissenscenter](admin-settings.md#knowledge-center)-Playbook verwenden möchten, wenden Sie sich in Ihrer Frage an das Wissenscenter. Beispiel:
+Um Ihr [Knowledge Center](admin-settings.md#knowledge-center)-Playbook zu verwenden, wenden Sie sich in Ihrer Frage an das Knowledge Center. Beispiel:
 
 `From the Knowledge Center, help me position our security solution for ABC Corp ahead of tomorrow's call.`
 

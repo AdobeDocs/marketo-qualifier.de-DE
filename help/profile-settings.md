@@ -19,10 +19,10 @@ level_v2:
 topic_v2:
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: ab54d20ccc80d88c3592d89c9f43feeb062ed82c
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '396'
-ht-degree: 3%
+source-wordcount: '451'
+ht-degree: 2%
 ---
 
 # Profileinstellungen
@@ -33,19 +33,18 @@ Erweitern Sie in der linken Navigation **[!UICONTROL Konfiguration]** und wähle
 
 ## E-Mail-Einstellungen
 
-Richten Sie auf **[!UICONTROL Registerkarte]** E-Mail-Einstellungen“ Ihre E-Mail-Verbindungen ein.
+Richten Sie auf der Registerkarte **[!UICONTROL E-Mail-Einstellungen]** Ihre E-Mail-Verbindungen ein.
 
-* **[!UICONTROL E-Mail-Verbindungen]** - Wählen Sie Microsoft Outlook oder Google aus und folgen Sie dem Anmeldevorgang. Unter [Outlook verbinden](integrations.md#connect-outlook) finden Sie den von Ihnen genehmigten Zugriff und ggf. den Genehmigungspfad des Administrators.
-* **[!UICONTROL E-Mail-Signatur]** - Fügen Sie die in generierten E-Mails verwendete Signatur hinzu oder aktualisieren Sie sie. Fügen Sie Ihren [Meeting-Buchungs](outbound-workflows.md#meeting-booking)-Link ein, damit potenzielle Kunden Zeit mit Ihnen planen können.
-* **[!UICONTROL Meeting-Buchungslink]** - Senden Sie eine Besprechungseinladung in Ihre E-Mails. Verwendet die Besprechungs-URL.
+* **[!UICONTROL E-Mail-Verbindungen]** — Wählen Sie Microsoft Outlook oder Google aus und folgen Sie dem Anmeldevorgang. Unter [Outlook verbinden](integrations.md#connect-outlook) finden Sie den von Ihnen genehmigten Zugriff und ggf. den Genehmigungspfad des Administrators.
+* **[!UICONTROL E-Mail-Signatur]** — Fügen Sie die Signatur hinzu, die in generierten E-Mails verwendet wird, oder aktualisieren Sie sie.
 
 ### E-Mail-Zeichnungskontext
 
 ![E-Mail-Kontext](assets/profile-email-instructions.png)
 
-Verwenden Sie **[!UICONTROL E-Mail]** Zeichnungskontext, um den E-Mail-Ton, die Struktur und den Stil festzulegen, sodass E-Mails konsistent sind.
+Verwenden Sie den **[!UICONTROL E-Mail-Zeichnungskontext]**, um den E-Mail-Ton, die Struktur und den Stil festzulegen, damit E-Mails konsistent sind.
 
-Schreiben Sie Ihren Kontext im Bereich **[!UICONTROL E-Mail-Zeichnungskontext]** als Markdown.
+Schreiben Sie Ihren Kontext im Bereich **[!UICONTROL E-Mail-Zeichnungskontext]** in einfachem Markdown.
 Damit können Sie Folgendes definieren:
 
 * Ton und Stimme
@@ -59,11 +58,15 @@ Standardmäßig verwenden Entwürfe einen Kontext im Hausstil, sodass sich Ihre 
 
 ## Kalenderkonfiguration
 
-Legen Sie auf **[!UICONTROL Registerkarte]** Kalenderkonfiguration“ Ihre Zeitzone und Verfügbarkeit fest.
+Durch das Verbinden eines Kalenders wird Ihre persönliche Buchungsseite und Ihr Buchungslink in [!DNL Adobe Marketo Qualifier] eingerichtet. Interessenten sehen Ihre offenen Zeiten in ihrer eigenen Zeitzone. Marketo Qualifier fügt den Buchungs-Link zu Ihren Outreach-E-Mails hinzu, sodass Sie keine Zeitplan-URL erstellen oder einfügen müssen.
 
-* **[!UICONTROL Kalenderverbindung]** - Wählen Sie **[!UICONTROL Verbinden]** und folgen Sie dem Microsoft-Anmeldeprozess.
-* **[!UICONTROL E-Mail zur Besprechungsbestätigung]** - Definieren Sie den Betreff und Text der Bestätigungs-E-Mail, die ein Interessent nach der Buchung eines Meetings erhält.
-* **[!UICONTROL Voreinstellungen]** - Legt die standardmäßige Länge der Besprechung und den Puffer zwischen den Besprechungen fest.
+Verbinden Sie auf der Registerkarte **[!UICONTROL Kalenderkonfiguration]** Ihren Kalender und konfigurieren Sie Besprechungsvoreinstellungen.
+
+* **[!UICONTROL Kalenderverbindung]**—Wählen Sie **[!UICONTROL Mit Outlook verbinden]** oder **[!UICONTROL Mit Google verbinden]** und folgen Sie dem Anmeldevorgang.
+* **[!UICONTROL E-Mail zur Besprechungsbestätigung]**: Definieren Sie Betreff und Text der Bestätigungs-E-Mail, die ein Interessent nach der Buchung eines Meetings erhält. Um einen Team-Link zur Besprechung hinzuzufügen, wählen Sie **[!UICONTROL Microsoft Teams-Besprechungslink einschließen]**.
+* **[!UICONTROL Voreinstellungen]** - Legen Sie die standardmäßige Länge der Besprechung und den Puffer zwischen den Besprechungen fest.
+
+Öffnungszeiten entsprechend den Einstellungen für die [Kalenderverfügbarkeit](#calendar-availability). Informationen zur Buchung von Interessenten und dazu, wie Buchungen aufgezeichnet werden, finden Sie unter [Meeting-Buchung](outbound-workflows.md#meeting-booking).
 
 Wenn Sie den Kalender trennen:
 
@@ -75,8 +78,8 @@ Wenn Sie den Kalender trennen:
 
 Die Kalenderverfügbarkeit in Adobe Marketo Qualifier basiert auf zwei Eingaben:
 
-* Ihr verbundener Arbeitskalender, z. B. Outlook oder Gmail
-* Die Verfügbarkeits- und Zeitschlitzregeln in **[!UICONTROL Kalenderkonfiguration]**
+* Ihr vernetzter Outlook- oder Google-Kalender
+* Die Verfügbarkeits- und Zeitfensterregeln in **[!UICONTROL Kalenderverfügbarkeit]**
 
 Marketo Qualifier liest den Frei/Belegt-Status, nicht die Ereignisdetails, aus dem verbundenen Kalender. Er kombiniert diesen Status mit Ihren Regeln, um die Zeitfenster zu bestimmen, die potenzielle Kunden buchen können.
 

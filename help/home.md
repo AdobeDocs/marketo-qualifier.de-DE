@@ -1,6 +1,6 @@
 ---
 title: Übersicht über [!DNL Adobe Marketo Qualifier]
-description: Erfahren Sie mehr über [!DNL Adobe Marketo Qualifier], eine KI-gestützte App, die die Qualifizierung, Kontaktaufnahme und Käuferinteraktion von Interessenten für B2B-Vertriebsteams automatisiert.
+description: Erfahren Sie mehr über [!DNL Adobe Marketo Qualifier], eine KI-gesteuerte App, die die Qualifizierung, Kontaktaufnahme und Käuferinteraktion von Interessenten für B2B-Vertriebsteams automatisiert.
 feature: Agentic AI, Sales Insights, Account Journeys
 role: User
 TQID: 'https://experienceleague.adobe.com/4IsAlgFBxddHCz0-CLCDXPCHI7m3motiXhgCR6MZq0k'
@@ -21,9 +21,9 @@ level_v2:
 topic_v2:
   - id: bbbea26f-9621-49eb-9ab8-e06fb3bbce8c
     internal-label: Artificial intelligence
-source-git-commit: df256cf271296b82fab2ed10725a0d6bd165e05b
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '553'
+source-wordcount: '555'
 ht-degree: 17%
 ---
 
@@ -31,24 +31,24 @@ ht-degree: 17%
 
 [!DNL Adobe Marketo Qualifier] ist eine KI-gestützte App, die die Qualifizierung, Kontaktaufnahme und kanalübergreifende Interaktion von Käufern für Vertreter der Geschäftsentwicklung (BDRs) automatisiert. Der Account Qualification Agent analysiert Ihre Kunden und potenziellen Kunden, priorisiert diejenigen, die für den nächsten Schritt bereit sind, und entwirft personalisierte Maßnahmen auf der Grundlage Ihrer CRM-Daten.
 
-Die App ist neben [!DNL Marketo Engage], [!DNL Marketo Optimizer] und [!DNL Marketo Measure] Teil der [!DNL Marketo] Produktfamilie. BDRs können das [CRM-Plug-](crm-plugin-setup.md) verwenden, um direkt in Salesforce oder Microsoft Dynamics 365 auf Business Intelligence zuzugreifen, und das E-Mail-Plug-in, um in Outlook darauf zuzugreifen.
+Die App ist Teil der [!DNL Marketo]-Produktfamilie, neben [!DNL Marketo Engage], [!DNL Marketo Optimizer] und [!DNL Marketo Measure]. BDRs können das [CRM-Plug-in](crm-plugin-setup.md) verwenden, um direkt in Salesforce oder Microsoft Dynamics 365 auf Business Intelligence zuzugreifen, und das E-Mail-Plug-in, um in Outlook darauf zuzugreifen.
 
 ## Was Sie in [!DNL Marketo Qualifier] tun können
 
 * **Priorisieren Sie Interessenten und Konten** mit KI-generierten Aktivitätszusammenfassungen und signalbasierter Priorisierung.
-* **Erstellen Sie Ziellisten mit [Smart Audience (Beta)](smart-audience.md)** indem Sie Accounts in einfacher Sprache beschreiben, CRM-Daten und Wachstumssignale hinzufügen und bewertete Leads für einen ausgehenden Workflow überprüfen.
-* **Erstellen zielgesteuerter Outbound-Workflows** in denen KI eine Kadenz vorschlägt und für jeden Interessenten personalisierte E-Mails entwirft.
+* **Erstellen Sie Ziellisten mit [Smart Audience (Beta)](smart-audience.md)**, indem Sie Accounts in verständlicher Sprache beschreiben, CRM-Daten und Wachstumssignale hinzufügen und bewertete Leads für einen ausgehenden Workflow überprüfen.
+* **Erstellen zielgesteuerter ausgehender Workflows**, in denen KI eine Kadenz vorschlägt und für jeden Interessenten personalisierte E-Mails entwirft.
 * **Kontaktaufnahme in einer Warteschlange verarbeiten** für Telefonanrufe, LinkedInMails und E-Mail-Überprüfungen.
-* **Buchen Sie Meetings automatisch** indem Sie Ihren Kalender verbinden und einen persönlichen Buchungslink in Ihre Kadenz einfügen.
-* **Informieren Sie KI-Outreach mit Ihren eigenen Materialien** indem Sie im Knowledge Center ein Playbook erstellen.
-* **Stellen Sie Fragen in natürlicher Sprache** mit AI Chat, der Ihre CRM-, Interaktions- und Wissenscenter-Daten verwendet.
-* **Verfolgen der Outreach-** mit E-Mail- und Besprechungsbuchungsberichten.
+* **Meetings automatisch buchen**, indem Sie Ihren Kalender verbinden. Ihr persönlicher Buchungs-Link wird zu den Outreach-E-Mails für Sie hinzugefügt.
+* **Informieren Sie KI-Outreach mit Ihren eigenen Materialien**, indem Sie im Wissenszentrum ein Playbook erstellen.
+* **Stellen Sie Fragen in natürlicher Sprache** im KI-Chat, der Ihre CRM-, Interaktions- und Wissenscenter-Daten verwendet.
+* **Leistung der Kontaktaufnahme verfolgen** mit E-Mail- und Besprechungsbuchungsberichten.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3505356?captions=ger)
 
 ## Verwenden der Startseite
 
-Die Startseite bietet einen Ausgangspunkt für Ihre tägliche Arbeit. Eine Anleitung und Einstiegsaufforderungen beim ersten Mal helfen Ihnen beim Öffnen **[!UICONTROL KI-Chats]** und beim Stellen einer Frage. Über Schnelllinks gelangen Sie direkt zu **[!UICONTROL Interessenten]**, **[!UICONTROL Ausgehende Workflows]** und **[!UICONTROL Aufgaben]**.
+Die Startseite bietet einen Ausgangspunkt für Ihre tägliche Arbeit. Mithilfe von Hinweisen und Einführungsaufforderungen beim ersten Mal können Sie den **[!UICONTROL KI-Chat]** öffnen und eine Frage stellen. Über Schnelllinks gelangen Sie direkt zu **[!UICONTROL potenziellen Kunden]**, **[!UICONTROL ausgehenden Workflows]** und **[!UICONTROL Aufgaben]**.
 
 Auf der Startseite werden auch anstehende Aufgaben und ausgehende Workflows angezeigt. Wählen Sie in der Aufgabenliste Kalenderaufgaben oder von einem Agenten vorgeschlagene Aufgaben aus, damit Sie sich auf die Arbeit konzentrieren können, die als Nächstes wichtig ist.
 
