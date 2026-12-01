@@ -22,9 +22,9 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: fcdc5d36cbb1500cf984e1439291aa8dbf17b72b
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '404'
+source-wordcount: '477'
 ht-degree: 0%
 ---
 
@@ -43,44 +43,48 @@ Diese Steuerelemente gelten für alle Ansichten und Registerkarten:
 
 ## Organisationsleistung
 
-**[!UICONTROL Organisationsleistung]** Berichte über ausgehende Aktivitäten und Ergebnisse im gesamten Team. Es gibt drei Registerkarten: **[!UICONTROL Übersicht]**, **[!UICONTROL E-]** und **[!UICONTROL Aufgaben]**.
+**[!UICONTROL Organisationsleistung]** Berichte zu ausgehenden Aktivitäten und Ergebnissen im gesamten Team. Es umfasst drei Registerkarten: **[!UICONTROL Übersicht]**, **[!UICONTROL E-Mails]** und **[!UICONTROL Aufgaben]**.
 
 ### Registerkarte „Überblick“
 
-Die Registerkarte **[!UICONTROL Übersicht]** fasst die ausgehenden Ergebnisse zusammen. Klicken Sie auf eines der Felder, um das Diagramm mit diesen Informationen anzuzeigen.
+Die Registerkarte **[!UICONTROL Übersicht]** fasst ausgehende Ergebnisse zusammen. Klicken Sie auf eines der Felder, um das Diagramm mit diesen Informationen anzuzeigen.
 
-* **Kacheln**: Pipeline, E-Mail-Interaktion und manuelle Aktivität, jeweils mit einer Trendänderung im Vergleich zum vorherigen Zeitraum.
-* **Performance-Trenddiagramm**: Ausgehende Performance über den ausgewählten Zeitraum.
-* **[!UICONTROL Team-Aktivität]** Tabelle: Nach Vertreter kategorisierte Aktivität.
+* **Kacheln**: Pipeline, E-Mail-Interaktion und manuelle Aktivität, jeweils mit einer Trendänderung gegenüber dem vorherigen Zeitraum.
+* **Trenddiagramm für die Leistung**: Ausgehende Leistung über den ausgewählten Zeitraum.
+* **[!UICONTROL Teamaktivität]**: Tabelle: Aktivität nach Vertreter kategorisiert.
 * **Interessenten insgesamt**: Die Gesamtzahl der Interessenten, nicht nur der aktiven, sodass das gesamte ausgehende Volumen nicht unterzählt wird.
 
 ### Registerkarte „E-Mails“
 
-Die Registerkarte **[!UICONTROL E]** Mails) enthält Berichte zum E-Mail-Volumen und zur Effektivität:
+Die Registerkarte **[!UICONTROL E-Mails]** zeigt Berichte zum E-Mail-Volumen und zur Effektivität an:
 
-* **Kacheln**: Öffnungsrate und Klickrate, standardmäßig angezeigt, sodass die Leistung über Kampagnen mit unterschiedlichem Volumen hinweg vergleichbar ist. Um stattdessen die Rohanzahl der gesendeten, geöffneten, angeklickten und geantworteten E-Mails anzuzeigen, wählen Sie den Umschalter aus.
-* **Trenddiagramm für die wöchentliche E-Mail**: E-Mail-Aktivität nach Woche.
-* Tabelle der E-Mail-Leistung pro Vertreter
+* **Kacheln**: Öffnungs- und Klickrate, standardmäßig angezeigt, sodass die Leistung über Kampagnen mit unterschiedlichem Volumen hinweg vergleichbar ist. Um stattdessen die Rohanzahl der gesendeten, geöffneten, angeklickten und geantworteten E-Mails anzuzeigen, wählen Sie den Umschalter aus.
+* **Wöchentliches E-Mail-Trenddiagramm**: E-Mail-Aktivität nach Woche.
+* Tabelle der E-Mail-Leistung pro Vertreter Durchsuchen Sie die Tabelle nach einem Teammitglied, um dessen E-Mail-Ergebnisse zu finden, ohne die vollständige Liste zu durchsuchen.
 
 Marketo Qualifier weist Abwesenheitsantworten und Bounces separate Status zu, damit Sie sie von Interessenteninteraktionen unterscheiden können.
 
 ### Registerkarte „Aufgaben“
 
-Die Registerkarte **[!UICONTROL Aufgaben]** enthält Berichte zur manuellen Kontaktaufnahme:
+Die Registerkarte **[!UICONTROL Aufgaben]** meldet manuelle Kontaktaufnahme:
 
 * **Kacheln**: Telefonanruf und Abschluss von LinkedIn-Nachrichten, einschließlich Abschlussrate.
-* **Trend-Diagramm**: Aufgabenabschluss über den ausgewählten Zeitraum.
+* **Trend-Diagramm für Aufgaben**: Aufgabenabschluss über den ausgewählten Zeitraum.
 * Tabelle der repräsentativen Aufgaben.
 
 ## Kampagnenleistung
 
-**[!UICONTROL Kampagnenleistung]** Berichte über ausgehende Ergebnisse nach ausgehenden Workflow-Kampagnen:
+**[!UICONTROL Kampagnenleistung]** meldet ausgehende Ergebnisse nach ausgehender Workflow-Kampagne:
 
 * **KPI-Kacheln**: Aktive Interessenten, Öffnungsrate, Klickrate, Antwortrate und gebuchte Meetings. Das System zeigt standardmäßig die Öffnungs- und Klickrate an, sodass die Leistung in allen Kampagnen mit unterschiedlichem Volumen vergleichbar ist. Um stattdessen Rohzahlen anzuzeigen, wählen Sie den Umschalter aus.
-* **Diagramm zur Entwicklung der Kampagnenmetriken**: Kampagnen-KPIs über den ausgewählten Zeitraum.
-* **[!UICONTROL Kampagnen]** Tabelle: E-Mail-, Meeting-, Aufruf- und LinkedIn-Nachrichtenaktivität für jede Kampagne. Um Details auf repräsentativer Ebene für eine Kampagne anzuzeigen, erweitern Sie deren Zeile.
+* **Trenddiagramm der Kampagnenmetriken**: Kampagnen-KPIs über den ausgewählten Zeitraum.
+* Tabelle **[!UICONTROL Kampagnen]**: E-Mail-, Meeting-, Aufruf- und LinkedIn-Nachrichtenaktivität für jede Kampagne. Um Details auf repräsentativer Ebene für eine Kampagne anzuzeigen, erweitern Sie deren Zeile.
 
-Informationen [&#x200B; Generierung von Buchungen &#x200B;](outbound-workflows.md#meeting-booking) Sie unter „Besprechungsbuchung“.
+## Meeting gebucht
+
+**[!UICONTROL Gebuchte Meetings]** zählt Buchungen auf den persönlichen Buchungsseiten von Vertretern, einschließlich Buchungen über weitergeleitete Links. Jede Buchung ist mit dem ausgehenden Workflow verknüpft und steht hinter diesem. Wenn ein potenzieller Kunde die E-Mail-Adresse eines Vertreters weiterleitet und ein Kollege über diesen Link bucht, wird die Buchung für diesen Vertreter gezählt.
+
+Unter [Meeting-Buchung](outbound-workflows.md#meeting-booking) finden Sie das Buchungssystem und die Liste der gebuchten Meetings.
 
 >[!MORELIKETHIS]
 >
