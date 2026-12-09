@@ -19,9 +19,9 @@ level_v2:
 topic_v2:
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '451'
+source-wordcount: '459'
 ht-degree: 2%
 ---
 
@@ -29,13 +29,13 @@ ht-degree: 2%
 
 Erweitern Sie in der linken Navigation **[!UICONTROL Konfiguration]** und wählen Sie **[!UICONTROL Profileinstellungen]** aus. Verwenden Sie diese Einstellungen, um Ihre persönlichen Daten, E-Mail-Verbindung, Kalender und Chat-Verfügbarkeit zu verwalten.
 
-![Profileinstellungen](assets/profile-email-config.png)
+![Landingpage für Profileinstellungen mit E-Mail-Verbindungen und Signatureinstellungen](assets/profile-settings-default.png){width="800" zoomable="yes"}
 
 ## E-Mail-Einstellungen
 
 Richten Sie auf der Registerkarte **[!UICONTROL E-Mail-Einstellungen]** Ihre E-Mail-Verbindungen ein.
 
-* **[!UICONTROL E-Mail-Verbindungen]** — Wählen Sie Microsoft Outlook oder Google aus und folgen Sie dem Anmeldevorgang. Unter [Outlook verbinden](integrations.md#connect-outlook) finden Sie den von Ihnen genehmigten Zugriff und ggf. den Genehmigungspfad des Administrators.
+* **[!UICONTROL E-Mail-Verbindungen]** — Select Microsoft Outlook oder Google und folgen Sie dem Anmeldevorgang. Unter [Outlook verbinden](integrations.md#connect-outlook) finden Sie den von Ihnen genehmigten Zugriff und ggf. den Genehmigungspfad des Administrators.
 * **[!UICONTROL E-Mail-Signatur]** — Fügen Sie die Signatur hinzu, die in generierten E-Mails verwendet wird, oder aktualisieren Sie sie.
 
 ### E-Mail-Zeichnungskontext
@@ -62,7 +62,7 @@ Durch das Verbinden eines Kalenders wird Ihre persönliche Buchungsseite und Ihr
 
 Verbinden Sie auf der Registerkarte **[!UICONTROL Kalenderkonfiguration]** Ihren Kalender und konfigurieren Sie Besprechungsvoreinstellungen.
 
-* **[!UICONTROL Kalenderverbindung]**—Wählen Sie **[!UICONTROL Mit Outlook verbinden]** oder **[!UICONTROL Mit Google verbinden]** und folgen Sie dem Anmeldevorgang.
+* **[!UICONTROL Kalenderverbindung]**—Select **[!UICONTROL Mit Outlook verbinden]** oder **[!UICONTROL Mit Google verbinden]** und dem Anmeldevorgang folgen.
 * **[!UICONTROL E-Mail zur Besprechungsbestätigung]**: Definieren Sie Betreff und Text der Bestätigungs-E-Mail, die ein Interessent nach der Buchung eines Meetings erhält. Um einen Team-Link zur Besprechung hinzuzufügen, wählen Sie **[!UICONTROL Microsoft Teams-Besprechungslink einschließen]**.
 * **[!UICONTROL Voreinstellungen]** - Legen Sie die standardmäßige Länge der Besprechung und den Puffer zwischen den Besprechungen fest.
 

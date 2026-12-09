@@ -19,9 +19,9 @@ level_v2:
 topic_v2:
   - id: b5520579-b31f-4df7-9281-f0d9f91e2edc
     internal-label: Customer engagement
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '1225'
+source-wordcount: '1236'
 ht-degree: 0%
 ---
 
@@ -31,7 +31,7 @@ Verwenden Sie **[!UICONTROL Aufgaben]**, um die von ausgehenden Workflows generi
 
 Navigieren Sie im linken Navigationsbereich zu **[!UICONTROL Aktivitäten]** > **[!UICONTROL Aufgaben]**.
 
-![Aufgabenbereich](assets/tasks.png)
+![Aufgaben-Landingpage mit der Warteschlange für manuelle Aufgaben und ausgewählter E-Mail-Prüfungsaufgabe](assets/tasks-default.png){width="800" zoomable="yes"}
 
 ## Aufgabenansichten
 

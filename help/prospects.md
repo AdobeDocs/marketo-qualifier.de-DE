@@ -26,7 +26,7 @@ level_v2:
 topic_v2:
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
 source-wordcount: '1339'
 ht-degree: 0%
@@ -36,9 +36,9 @@ ht-degree: 0%
 
 Um die Leads und Kontakte anzuzeigen, auf die Sie zugreifen können, wählen Sie **[!UICONTROL Interessenten]** in der linken Navigationsleiste aus. In der Liste können Sie den Status und die letzte Aktivität jedes Interessenten überprüfen.
 
-CRM-Felder, die mit Datensätzen wie „Inhaber“, „Erstellt von“, „Kampagne“ oder „Übergeordnetes Konto“ verknüpft sind, zeigen den Namen des verknüpften Datensatzes an.
+![Landingpage für potenzielle Kunden mit der Registerkarte „Leads“, Filtern und Interessentententabelle](assets/prospects-default.png){width="800" zoomable="yes"}
 
-![Tabelle mit Interessenten, in der der Lead-Status und die letzte Aktivität für das Interessenten-Management angezeigt werden](./assets/prospects.png){width="800" zoomable="yes"}
+CRM-Felder, die mit Datensätzen wie „Inhaber“, „Erstellt von“, „Kampagne“ oder „Übergeordnetes Konto“ verknüpft sind, zeigen den Namen des verknüpften Datensatzes an.
 
 * **[!UICONTROL Leads]**, die Ihnen im verbundenen CRM zugewiesen wurden, einschließlich Details aus den verknüpften Kontakten jedes Leads, sofern verfügbar.
 * **[!UICONTROL Kontakte]** Kontakte, die Ihnen im verbundenen CRM zugewiesen sind, einschließlich des zugehörigen Kontos. Die Kontaktdaten enthalten auch den Namen des Inhabers. Diese Details sind für Salesforce und Microsoft Dynamics 365 verfügbar.

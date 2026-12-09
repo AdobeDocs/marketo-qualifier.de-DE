@@ -26,15 +26,19 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '1540'
+source-wordcount: '1565'
 ht-degree: 0%
 ---
 
 # Admin-Einstellungen
 
 Verwenden Sie **[!UICONTROL Admin-Einstellungen]**, um CRM-Integrationen zu konfigurieren, das Wissenscenter zu verwalten und E-Mail-Opt-outs zu konfigurieren.
+
+Um die Seite Administration zu öffnen, wählen Sie **[!UICONTROL Administration]** > **[!UICONTROL Admin-Einstellungen]** im linken Navigationsbereich aus.
+
+Landingpage für ![Admin-Einstellungen mit dem verbundenen Salesforce CRM und der Feldzuordnung](assets/admin-settings-default.png){width="800" zoomable="yes"}
 
 [!DNL Adobe Marketo Qualifier] Verbindung zu Salesforce oder Microsoft Dynamics 365 hergestellt. Durch diese Verbindung erhält die Account Qualification Agent (AQA) eine konsistente Ansicht von Leads, Konten, Kontakten, Aktivitäten und Eigentümern. Marketo Qualifier kann auch Outreach-Aktivitäten und den Opt-out-Status zurück in das CRM schreiben und Outreach-Aktivitäten mit Marketo synchronisieren.
 
@@ -170,7 +174,7 @@ In beiden Fällen spiegelt der generierte Inhalt die Botschaft in Ihrem Playbook
 ## Konfigurieren des globalen E-Mail-Opt-outs
 
 1. Erweitern Sie in der linken Navigation **[!UICONTROL Administration]** und wählen Sie **[!UICONTROL Admin-Einstellungen]**.
-1. Wählen Sie **[!UICONTROL E-Mail-Einstellungen]** unter **[!UICONTROL Konformität]** aus.
+1. Select **[!UICONTROL E-Mail-Einstellungen]** unter **[!UICONTROL Konformität]**.
 1. Um eine Fußzeile zur Abmeldung an ausgehende E-Mails anzuhängen, aktivieren Sie **[!UICONTROL Ausschluss-Link in jede E-Mail einschließen]**.
 1. Geben Sie in der **[!UICONTROL Opt-out-Nachrichtenvorlage]** den Fußzeilentext ein. Schließen Sie das Token `{opt_out_link}` ein, in dem der Abmelde-Link angezeigt wird.
 
