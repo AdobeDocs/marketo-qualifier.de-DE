@@ -44,7 +44,7 @@ Die App ist Teil der [!DNL Marketo]-Produktfamilie, neben [!DNL Marketo Engage],
 * **Stellen Sie Fragen in natürlicher Sprache** im KI-Chat, der Ihre CRM-, Interaktions- und Wissenscenter-Daten verwendet.
 * **Leistung der Kontaktaufnahme verfolgen** mit E-Mail- und Besprechungsbuchungsberichten.
 
->[!VIDEO](https://video.tv.adobe.com/v/3505339)
+>[!VIDEO](https://video.tv.adobe.com/v/3505356?captions=ger)
 
 ## Verwenden der Startseite
 
