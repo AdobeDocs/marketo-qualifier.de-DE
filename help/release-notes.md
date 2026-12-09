@@ -9,12 +9,19 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: 1b13b182b776816186d45362d06076d94d69eb68
 workflow-type: tm+mt
-source-wordcount: '1069'
-ht-degree: 9%
+source-wordcount: '1185'
+ht-degree: 8%
 ---
 # [!DNL Adobe Marketo Qualifier] – Versionshinweise
+
+## Bevorstehende Version
+
+Der Veröffentlichungstermin für diese Updates ist noch festzulegen.
+
+* Entwürfe auf der neu gestalteten Seite „Touchpoints überprüfen“ überprüfen. Ermitteln Sie, welche potenziellen Kunden alle Prüfungen bestanden haben, zur Überprüfung gekennzeichnet wurden oder nicht generiert werden konnten, und vergleichen Sie die Bewertungen in fünf Qualitätsprüfungen. Verwenden Sie spezifisches Feedback, um Entwürfe zu korrigieren, die Überprüfung zu überspringen, wenn ein Entwurf als geschrieben gilt, oder um Entwürfe für ausgewählte Interessenten neu zu schreiben. [Weitere Informationen](outbound-workflows.md#review-and-refine-generated-emails).
+* Die Registerkarten „Übersicht“ in „Ausgehende Workflows und Ausgehende Leistung“ werden für Ihre eigenen Ergebnisse geöffnet und zeigen dieselben Zahlen für „Aktive Interessenten“ und „Besprechungen gebucht“ für denselben Filter und denselben Zeitraum. Löschen Sie den Filter, um Ihre gesamte Organisation anzuzeigen. Sortieren Sie die Tabelle Kampagnen in Ausgehende Leistung nach einer beliebigen Spalte. [Weitere Informationen](performance.md#overview-tab).
 
 ## Version November 2026
 

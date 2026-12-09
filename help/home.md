@@ -21,10 +21,10 @@ level_v2:
 topic_v2:
   - id: bbbea26f-9621-49eb-9ab8-e06fb3bbce8c
     internal-label: Artificial intelligence
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '555'
-ht-degree: 17%
+source-wordcount: '577'
+ht-degree: 16%
 ---
 
 # [!DNL Adobe Marketo Qualifier]
@@ -48,6 +48,10 @@ Die App ist Teil der [!DNL Marketo]-Produktfamilie, neben [!DNL Marketo Engage],
 
 ## Verwenden der Startseite
 
+Um Ihren täglichen Startpunkt zu öffnen, wählen Sie **[!UICONTROL Startseite]** im linken Navigationsbereich aus.
+
+![Startseite mit KI-Chat, anstehenden Aufgaben und Agentenempfehlungen](assets/home-default.png){width="800" zoomable="yes"}
+
 Die Startseite bietet einen Ausgangspunkt für Ihre tägliche Arbeit. Mithilfe von Hinweisen und Einführungsaufforderungen beim ersten Mal können Sie den **[!UICONTROL KI-Chat]** öffnen und eine Frage stellen. Über Schnelllinks gelangen Sie direkt zu **[!UICONTROL potenziellen Kunden]**, **[!UICONTROL ausgehenden Workflows]** und **[!UICONTROL Aufgaben]**.
 
 Auf der Startseite werden auch anstehende Aufgaben und ausgehende Workflows angezeigt. Wählen Sie in der Aufgabenliste Kalenderaufgaben oder von einem Agenten vorgeschlagene Aufgaben aus, damit Sie sich auf die Arbeit konzentrieren können, die als Nächstes wichtig ist.
@@ -56,7 +60,7 @@ Auf der Startseite werden auch anstehende Aufgaben und ausgehende Workflows ange
 
 ::::landing-cards-container
 :::card
-![icon](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=de)
+![Symbol](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=de)
 
 Erste Schritte
 
@@ -66,7 +70,7 @@ Schließen Sie die einmalige Administratoreinrichtung für Benutzergruppen und e
 :::
 
 :::card
-![icon](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=de)
+![Symbol](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=de)
 
 Prospects
 
@@ -76,7 +80,7 @@ Interessentenliste erstellen, filtern und überprüfen.
 :::
 
 :::card
-![icon](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=de)
+![Symbol](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=de)
 
 Konten
 
@@ -86,7 +90,7 @@ Priorisieren Sie die Kontaktaufnahme mit Pipeline- und Interaktionsdaten auf Kon
 :::
 
 :::card
-![icon](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=de)
+![Symbol](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=de)
 
 Intelligente Zielgruppe (Beta)
 
@@ -96,7 +100,7 @@ Konto- und Lead-Listen erstellen und priorisieren und dann ausgewählte Leads zu
 :::
 
 :::card
-![icon](https://cdn.experienceleague.adobe.com/icons/code-branch.svg?lang=de)
+![Symbol](https://cdn.experienceleague.adobe.com/icons/code-branch.svg?lang=de)
 
 Ausgehende Workflows
 
@@ -106,7 +110,7 @@ Erstellen Sie zielgesteuerte Kadenzen mit KI-generierten, personalisierten E-Mai
 :::
 
 :::card
-![icon](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=de)
+![Symbol](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=de)
 
 Aufgaben
 
@@ -116,7 +120,7 @@ Telefonanruf, LinkedInMail und E-Mail-Prüfungsaufgaben in einer Warteschlange v
 :::
 
 :::card
-![icon](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=de)
+![Symbol](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=de)
 
 Leistung
 
@@ -126,7 +130,7 @@ Leistung
 :::
 
 :::card
-![icon](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=de)
+![Symbol](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=de)
 
 Knowledge Center
 
@@ -136,7 +140,7 @@ Erstellen Sie ein Playbook, das KI-Reichweite und Hilfe in Ihren Materialien erm
 :::
 
 :::card
-![icon](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=de)
+![Symbol](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=de)
 
 Integrationen
 
@@ -146,7 +150,7 @@ Verbinden Sie Salesforce oder Microsoft Dynamics 365 und ordnen Sie Ihre Felder 
 :::
 
 :::card
-![icon](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=de)
+![Symbol](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=de)
 
 CRM-Plug-in-Einrichtung
 
@@ -156,7 +160,7 @@ Installieren Sie das CRM-Plug-in und konfigurieren Sie Salesforce-Aktionen für 
 :::
 
 :::card
-![icon](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=de)
+![Symbol](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=de)
 
 Profileinstellungen
 
@@ -166,7 +170,7 @@ Konfigurieren Sie die Verfügbarkeit Ihrer E-Mails, Signaturen und Kalender.
 :::
 
 :::card
-![icon](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=de)
+![Symbol](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=de)
 
 KI-Chat
 

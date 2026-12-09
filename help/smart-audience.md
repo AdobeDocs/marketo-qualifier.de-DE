@@ -4,15 +4,19 @@ description: Erfahren Sie, wie Sie mit Smart Audience (Beta) Account-Listen erst
 feature: Agentic AI, Sales Insights, Account Journeys
 role: User
 badgeBeta: label="Beta" type="Informative"
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '1351'
+source-wordcount: '1374'
 ht-degree: 1%
 ---
 
 # Intelligente Zielgruppe (Beta)
 
 Smart Audience (Beta) hilft Ihnen, die Konten und Personen zu finden, die als Nächstes in [!DNL Adobe Marketo Qualifier] arbeiten. Beschreiben Sie Ihre Audience in verständlicher Sprache, verfeinern Sie die Kontenliste mit CRM-Daten und Wachstumssignalen, finden Sie relevante Leads und fügen Sie ausgewählte Leads zu einem ausgehenden Workflow hinzu.
+
+Um die Landingpage zu öffnen, wählen Sie in der linken Navigationsleiste **[!UICONTROL Smart Audience]** aus.
+
+![Landingpage für intelligente Zielgruppen mit einer Beispiel-Zielgruppe und Einstiegsaufforderungen](assets/smart-audience-default.png){width="800" zoomable="yes"}
 
 Arbeiten Sie in der Listenansicht mit dem Raster, den Filtern und den Schaltflächen oder verwenden Sie den Chat, um zu beschreiben, was Sie möchten. Beide arbeiten auf derselben Liste: Änderungen in einer Liste werden in der anderen angezeigt. Wenn eine Änderung nicht sofort angezeigt wird, wählen Sie **[!UICONTROL Aktualisieren]**.
 
@@ -142,7 +146,7 @@ Lesen Sie die Begründung und die verfügbaren Daten, bevor Sie entscheiden, an 
 Fügen Sie nach der Überprüfung der Leads die Leads, die Sie einem vorhandenen ausgehenden Workflow hinzufügen möchten, hinzu.
 
 1. Filtern und wählen Sie auf der Registerkarte **[!UICONTROL Leads]** die gewünschten Leads aus. Wählen Sie beispielsweise Leads mit einer E-Mail-Adresse und einer Mindestpunktzahl von 70 aus.
-1. Wählen Sie **[!UICONTROL Zu ausgehendem Workflow hinzufügen]**.
+1. Select **[!UICONTROL Zu ausgehendem Workflow hinzufügen]**.
 1. Wählen Sie den Workflow aus und bestätigen Sie.
 1. Überprüfen Sie die Bestätigung. Die Spalte **[!UICONTROL Workflow]** zeigt **[!UICONTROL Zugewiesen]** für die hinzugefügten Leads.
 

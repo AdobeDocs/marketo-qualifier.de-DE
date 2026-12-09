@@ -21,15 +21,19 @@ topic_v2:
     internal-label: Artificial intelligence
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '3496'
+source-wordcount: '4244'
 ht-degree: 0%
 ---
 
 # Ausgehende Workflows
 
 Ein ausgehender Workflow ist eine zielgesteuerte Outreach-Kadenz. Definieren Sie die Zielgruppen- und Zielgruppenkriterien. KI schlägt dann eine Multi-Touch-Kadenz vor und schreibt für jeden Interessenten personalisierten E-Mail-Inhalt. Bevor Sie die Kadenz aktivieren, überprüfen und genehmigen Sie jede E-Mail.
+
+Um Ihre Workflows zu durchsuchen, wählen Sie **[!UICONTROL Ausgehende Workflows]** im linken Navigationsbereich aus.
+
+![Landingpage für ausgehende Workflows mit der Registerkarte „Durchsuchen“ und Workflow-Tabelle](assets/outbound-workflows-default.png){width="800" zoomable="yes"}
 
 Ein ausgehender Workflow verbindet vier Elemente:
 
@@ -50,7 +54,8 @@ Die KI verwendet das Ziel, Zielgruppenfilter vorzuschlagen, die Kadenz zu entwer
 | **Touchpoint-Eingabeaufforderung** | Anweisungen, die die KI beim Generieren einer E-Mail-Betreffzeile und eines Textkörpers für einen Interessenten befolgt, einschließlich Ton, Länge, Fokus und call to action. |
 | **Kadenz** | Die vollständige Sequenz von Touchpoints: wie viele, in welcher Reihenfolge und an welchen Tagen. |
 | **Zielgruppenbestimmungsfilter** | Eine Bedingung, die den ausgehenden Workflow auf eine Untergruppe von potenziellen Kunden beschränkt. |
-| **Entwurf** | Eine generierte E-Mail, die zur Überprüfung bereit, aber noch nicht genehmigt ist. |
+| **Entwurf** | Eine generierte E-Mail, die noch nicht genehmigt wurde. Jeder Entwurf zeigt an, ob er alle Qualitätsprüfungen bestanden hat oder bearbeitet werden muss. |
+| **Qualitätsprüfungen** | Prüft, ob die erstellten Entwürfe vor der Genehmigung hinsichtlich Anweisungen, Schreibqualität und Formatierung bewertet werden. |
 | **Argumentation** | Die Erklärung der KI, wie sie eine bestimmte E-Mail geschrieben hat, einschließlich der verwendeten Signale und Datenquellen. |
 | **Registrierung** | Entwürfe eines Interessenten validieren , wodurch die Kadenz und die Warteschlangen der E-Mails aktiviert werden, die im Versandfenster des ausgehenden Workflows gesendet werden sollen. |
 
@@ -161,12 +166,12 @@ Der Abschnitt **[!UICONTROL Einstellungen]** steuert, wie der ausgehende Workflo
 1. Überprüfen Sie den Namen des **[!UICONTROL ausgehenden Workflows]** und ändern Sie ihn bei Bedarf.
 1. Bestätigen Sie in **[!UICONTROL Max. Interessenten pro ausgehendem Workflow]** die maximale Anzahl von Interessenten, die der ausgehende Workflow gleichzeitig verwalten kann.
 1. Legen Sie das **[!UICONTROL Sendefenster]** für die Stunden fest, in denen ausgehende E-Mails gesendet werden dürfen.
-1. Wählen Sie die Wochentage aus, an denen E-Mails gesendet werden können. Um Wochenendsendungen zu vermeiden, wählen Sie nur die Wochentage aus, anstatt eine separate Einstellung **[!UICONTROL Wochenenden überspringen]** zu verwenden.
+1. Select : Die Wochentage, an denen E-Mails gesendet werden können. Um Wochenendsendungen zu vermeiden, wählen Sie nur die Wochentage aus, anstatt eine separate Einstellung **[!UICONTROL Wochenenden überspringen]** zu verwenden.
 1. Wählen Sie aus, ob der Versand während der aktivsten Stunden jedes Interessenten durchgeführt werden soll.
 1. Um Folgekontaktpunkte automatisch zu stoppen, sobald ein Interessent ein Meeting bucht, aktivieren Sie **[!UICONTROL Sitzungsbuchungspause]**.
 1. Wählen Sie aus, ob die Zeitzone jedes Interessenten oder die Zeitzone **[!UICONTROL des ausgehenden Workflows]** für den Versandzeitpunkt verwendet werden soll. Wenn Sie die Zeitzone des ausgehenden Workflows verwenden, vergewissern Sie sich, dass sie mit Ihrer Audience übereinstimmt.
 1. Behalten Sie unter **[!UICONTROL Berechtigungen]** **[!UICONTROL die Privatsphäre]** bei (Standard) oder wählen Sie **[!UICONTROL Für alle freigegeben]**. Weitere Informationen finden Sie unter [Ausgehenden Workflow freigeben](#share-an-outbound-workflow).
-1. Wählen Sie **[!UICONTROL Speichern und Interessenten hinzufügen]**, um die Ansicht zur Interessentenauswahl zu öffnen.
+1. Select **[!UICONTROL Speichern und Interessenten hinzufügen]**, um die Ansicht zur Interessentenauswahl zu öffnen.
 
 Um das Sendefenster, die Zeitzone, die Tage, die Folgenachricht und die Abwesenheitsregeln, die Sichtbarkeit und die Vorschlagskadenz auf ihre Standardwerte zurückzusetzen, aktivieren Sie **[!UICONTROL Auf Standardeinstellungen zurücksetzen]**. Der Name des ausgehenden Workflows bleibt unverändert.
 
@@ -183,7 +188,7 @@ Sie können Leads auch zu einem vorhandenen ausgehenden Workflow aus einer [List
    Die Zeilen enthalten normalerweise den Namen des Interessenten, das Konto, die E-Mail-Adresse, die Stellenbezeichnung, den Interaktionsstatus und den Status des Interessenten.
 
 1. Filter hier anpassen, wenn Sie die Liste erweitern oder eingrenzen müssen.
-1. Wählen Sie Interessenten mithilfe der Kontrollkästchen aus.
+1. Interessenten aus Select verwenden die Kontrollkästchen.
 
    Aktivieren Sie das Kontrollkästchen Alle auswählen , um mehrere Interessenten auszuwählen. Um einen Bereich auszuwählen, wählen Sie einen Interessenten aus, halten Sie dann die Umschalttaste gedrückt und wählen Sie einen anderen aus, um die geeigneten Interessenten in die aktuelle Listenreihenfolge aufzunehmen.
 
@@ -191,7 +196,9 @@ Sie können Leads auch zu einem vorhandenen ausgehenden Workflow aus einer [List
 
 1. Um mit der Generierung pro Interessent zu beginnen, wählen Sie **[!UICONTROL Weiter: Touchpoints prüfen]**.
 
-KI generiert eine personalisierte E-Mail für jeden ausgewählten Interessenten und E-Mail-Touchpoint. Telefon- und LinkedInMail-Touchpoints bleiben geplante Schritte. Um während der Generierung weiter zu arbeiten, wählen Sie **[!UICONTROL Bei Fertigstellung benachrichtigen]**.
+KI generiert eine personalisierte E-Mail für jeden ausgewählten Interessenten und E-Mail-Touchpoint. Telefon- und LinkedInMail-Touchpoints bleiben geplante Schritte.
+
+Die Seite **[!UICONTROL Touchpoints prüfen]** zeigt den Fortschritt beim Schreiben, Überprüfen und Bewerten von Entwürfen an. Die **[!UICONTROL Generierungszusammenfassung]** zeigt an, wie viele Entwürfe von Interessenten bereit sind, während der Rest noch geschrieben wird. Das Diagramm wird mit Prüfungen ausgefüllt und die Seite wird automatisch ohne Aktualisierung aktualisiert. Um während der Generierung weiter zu arbeiten, wählen Sie **[!UICONTROL Bei Fertigstellung benachrichtigen]**.
 
 Für jeden Interessenten kombiniert die KI die Touchpoint-Eingabeaufforderung mit Personen- und Account-Daten, dem Interaktionsverlauf und den neuesten Nachrichten, um eine Betreffzeile und einen Text zu erstellen.
 
@@ -201,23 +208,63 @@ E-Mails können auch in der Sprache des Interessenten generiert werden, mit korr
 
 ## Überprüfen und Verfeinern generierter E-Mails
 
-Nach Abschluss der Generierung werden Sie in der Detailansicht des ausgehenden Workflows aufgefordert, die Entwürfe zu überprüfen. [!DNL Marketo Qualifier] sendet keine E-Mail, bis Sie sie genehmigen.
+Die Seite **[!UICONTROL Touchpoints prüfen]** hilft Ihnen dabei, Entwürfe zu finden, die Aufmerksamkeit erfordern, bevor Sie eine Kontaktaufnahme genehmigen. [!DNL Marketo Qualifier] prüft generierte Entwürfe und schreibt einen Entwurf, bei dem eine Qualitätsprüfung ausbleibt, automatisch um, und prüft ihn dann erneut. Wenn er immer noch keinen Scheck erhält, wird der Interessent zur Überprüfung gekennzeichnet. Markierte Interessenten können erst dann genehmigt werden und ihre E-Mails werden gesendet, wenn Sie die Entwürfe korrigiert haben oder [Überprüfung überspringen](#skip-review-for-a-flagged-prospect).
 
-Bevor ein Entwurf zur Überprüfung angezeigt wird, prüft [!DNL Marketo Qualifier] ihn anhand von Qualitätsrichtlinien. Wenn er nicht ausreicht, wird der Entwurf mithilfe bestimmter Rückmeldungen neu geschrieben und erneut überprüft. Dieselben Richtlinien fließen in den ersten Entwurf ein, sodass die meisten E-Mails sie beim ersten Durchlauf erfüllen. Die Prüfungen stellen sicher, dass:
+1. Um **[!UICONTROL Touchpoints prüfen]** in der Detailansicht des ausgehenden Workflows zu öffnen, wählen Sie **[!UICONTROL Entwürfe prüfen]** im Banner aus.
+1. Überprüfen Sie die **[!UICONTROL Generierungszusammenfassung]**. Prozentualer Anteil und Anzahl der potenziellen Kunden, deren Entwürfe bei jeder Prüfung bestanden haben, mit nach Bereitschaft gruppierten potenziellen Kunden.
 
-* Der Textkörper der E-Mail enthält nur die Nachricht für den Interessenten, ohne interne Hinweise, Begründungen oder Quellenverweise.
-* Eine Besprechungsanfrage wird nur angezeigt, wenn Ihr Kalender in den [Profileinstellungen](profile-settings.md#calendar-configuration) verbunden ist und die Touchpoint-Eingabeaufforderung nach einer Besprechungsanfrage fragt.
-* Aufzählungslisten sind korrekt formatiert.
-* Die E-Mail vermeidet KI-Soundmuster, einschließlich AEM-Bindestriche, Listen von drei, Formulierungen mit „nicht nur X, sondern Y“ und Klischees.
+   ![Generierungszusammenfassung mit Gruppen für Entwurfsbereitschaft und Bewertungen aus fünf Qualitätsprüfungen](assets/review-touchpoints-quality-checks.png){width="800" zoomable="yes"}
 
-Sie überprüfen, bearbeiten und genehmigen weiterhin jede E-Mail, bevor sie gesendet wird. Argumentation, direkte Bearbeitungen und **[!UICONTROL Generieren mit KI]** funktionieren wie zuvor.
+1. Um die Liste potenzieller Kundinnen und Kunden zu fokussieren, wählen Sie eine Gruppe aus:
 
-1. Wählen Sie in der Detailansicht „Ausgehender Workflow“ die Option **[!UICONTROL Entwürfe überprüfen]** im Banner aus.
-1. Der Schritt **[!UICONTROL Touchpoints überprüfen]** hat zwei Registerkarten:
-   * **[!UICONTROL Bereit für Überprüfung]** - E-Mails, deren Generierung abgeschlossen ist.
-   * **[!UICONTROL Generieren]** - E-Mails, die noch geschrieben werden.
-1. Um die Touchpoints eines Interessenten auf der rechten Seite zu laden, wählen Sie den Namen des Interessenten in der Liste auf der linken Seite aus.
-1. Um einen Touchpoint zu erweitern und die gesamte Betreffzeile und den gesamten Hauptteil zu lesen, verwenden Sie seinen Pfeil (**>**).
+   * **[!UICONTROL Alle Prüfungen bestanden]**: Jeder Entwurf hat alle Qualitätsprüfungen bestanden.
+   * **[!UICONTROL Zur Überprüfung markiert]**: Vor dem Senden muss mindestens ein Entwurf überprüft und behoben werden.
+   * **[!UICONTROL Nicht generiert]**: Entwürfe konnten nicht geschrieben werden. Wählen Sie den Interessenten aus, um die Gründe dafür anzuzeigen.
+
+1. Um die Touchpoints eines potenziellen Kunden auf der rechten Seite zu laden, wählen Sie dessen Namen in der Liste auf der linken Seite aus. Um zur vollständigen Liste zurückzukehren, wählen Sie **[!UICONTROL Alle Interessenten anzeigen]**.
+1. Um die vollständige Betreffzeile und den Hauptteil eines Touchpoints zu lesen, erweitern Sie sie.
+
+### Qualitätsprüfungen überprüfen
+
+Das Diagramm **[!UICONTROL Qualitätsprüfungen]** bewertet Entwürfe bei fünf Prüfungen von 0 bis 100:
+
+* **[!UICONTROL Übereinstimmung der Workflow-Anweisungen]**: Wie gut der Entwurf den Touchpoint-Anweisungen entspricht, wobei die Sachbehauptungen durch die verfügbaren Informationen unterstützt werden.
+* **[!UICONTROL Übereinstimmung bei benutzerdefinierten Anweisungen]**: Wie gut der Entwurf Ihren benutzerdefinierten Anweisungen bezüglich Ton, Wortlaut und Schreibstil entspricht.
+* **[!UICONTROL Kopierbereitschaft]**: Gibt an, ob Betreff und Textkörper eine fertige Kopie für den Empfänger enthalten, wobei die Personalisierung aufgelöst und internes Material ausgeschlossen wird.
+* **[!UICONTROL Natürlicher Schreibstil]**: Gibt an, ob bei dem Entwurf die Programmiersprache und formelhafte Formulierungen vermieden werden.
+* **[!UICONTROL Formatierungskorrektur]**: Ob der Entwurf nicht angeforderte EM-Bindestriche und fehlerhafte Listen vermeidet und bei Bedarf korrekt platzierte und formatierte Besprechungslinks enthält.
+
+Vergleichen Sie **[!UICONTROL Alle Interessenten]**, **[!UICONTROL Alle Prüfungen bestanden]** und **[!UICONTROL Zur Überprüfung markiert]**, um herauszufinden, wo Entwürfe bearbeitet werden müssen. Um zu sehen, was ein Scheck misst und wie jede Gruppe bewertete, zeigen Sie auf den Scheck.
+
+Jeder Touchpoint zeigt an, dass **[!UICONTROL alle Prüfungen bestanden haben]** oder **[!UICONTROL erforderliche Änderungen]**. Für markierte Interessenten kennzeichnet ein Banner, wie viele Prüfungen überprüft werden müssen, und enthält Links zu den betroffenen Schritten.
+
+1. Um den betroffenen Touchpoint zu öffnen, wählen Sie den entsprechenden Schritt-Link im Banner aus.
+1. Erweitern Sie den Touchpoint mit der Kennzeichnung **[!UICONTROL Bearbeitungen erforderlich]**.
+1. Überprüfen Sie unter **[!UICONTROL Argumentation]** das **[!UICONTROL Zitat aus dem Entwurf]**, dem **[!UICONTROL Problem]** und der **[!UICONTROL vorgeschlagenen Korrektur]**.
+1. Bearbeiten oder umschreiben Sie den Entwurf und überprüfen Sie dann das Ergebnis, bevor Sie es genehmigen.
+
+### Überprüfung für einen markierten potenziellen Kunden überspringen
+
+Überprüfung nur überspringen, wenn die markierten Entwürfe gelesen wurden und entschieden wurde, dass sie wie geschrieben versendet werden können. Durch Überspringen der Überprüfung werden die markierten Prüfungen überschrieben und der Interessent **[!UICONTROL als genehmigt und versandbereit markiert]**.
+
+1. Select hat den Interessenten markiert und die betroffenen Touchpoints gelesen.
+1. Select **[!UICONTROL Überprüfung überspringen]** im Banner.
+1. Überprüfen Sie die Bestätigung und bestätigen Sie, dass Sie die Überprüfung überspringen möchten.
+
+Die Aktion wird in der **[!UICONTROL Aktivität]** des Interessenten aufgezeichnet. Um dies rückgängig zu machen, wählen Sie **[!UICONTROL Rückgängig]** in der Bestätigungsnachricht aus.
+
+### Entwürfe für ausgewählte Interessenten neu schreiben
+
+Um Entwürfe für mehrere Interessenten zu ändern, ohne den ausgehenden Workflow neu zu starten, verwenden Sie **[!UICONTROL Umschreiben]**.
+
+1. Wählen Sie in **[!UICONTROL Touchpoints prüfen]** Interessenten mithilfe ihrer Kontrollkästchen aus.
+1. Select **[!UICONTROL Neu schreiben]**.
+1. Wählen Sie für potenzielle Kunden mit vorhandenen Entwürfen „Alle Touchpoints“ oder „Bestimmte Touchpoints“ aus. Fügen Sie bei Bedarf benutzerdefinierte Anweisungen hinzu, z. B. `Focus on the prospect's recent funding round`.
+1. Bestätigen Sie die Neufassung, überprüfen Sie dann die neuen Entwürfe und die Ergebnisse der Qualitätsprüfung.
+
+Für Interessenten in **[!UICONTROL Nicht generiert]** generiert Rewrite Entwürfe für alle Touchpoints mithilfe der Touchpoint-Anweisungen des ausgehenden Workflows. Sie können diese Interessenten zusammen mit Interessenten auswählen, die bereits Entwürfe haben. Ihre Touchpoint-Auswahl und die benutzerdefinierten Anweisungen gelten für bestehende Entwürfe. Die anderen Interessenten erhalten Entwürfe für alle Touchpoints.
+
+Um eine einzelne E-Mail im Editor neu zu schreiben, verwenden Sie stattdessen **[!UICONTROL Mit KI generieren]**.
 
 ### Lesen der KI-Argumentation
 
@@ -252,15 +299,17 @@ Verwenden Sie für strukturelle Änderungen oder Hervorhebungsänderungen **[!UI
 
 Validierung aktiviert die Kadenz für einen Interessenten. Das System sendet erst dann E-Mails an einen Interessenten, wenn Sie diese validieren und registrieren.
 
+Korrigieren Sie für einen markierten Interessenten die Entwürfe vor der Genehmigung oder verwenden Sie [Überprüfung überspringen](#skip-review-for-a-flagged-prospect), um die markierten Prüfungen zu überschreiben. Durch das Überspringen der Überprüfung wird der Interessent **[!UICONTROL als genehmigt und versandbereit markiert]**.
+
 1. Wählen Sie unter **[!UICONTROL Touchpoints prüfen]** die Interessenten aus, deren E-Mails Sie geprüft haben und die zum Versand bereit sind.
 
    Verwenden Sie einzelne Kontrollkästchen oder das Kontrollkästchen Alle auswählen . Überprüfen Sie die ausgewählte Anzahl, heben Sie die Auswahl von potenziellen Kunden auf, die Sie nicht genehmigen möchten, oder löschen Sie die Auswahl und beginnen Sie erneut.
 
-1. Wählen Sie **[!UICONTROL Interessenten genehmigen und registrieren]** in der rechten unteren Ecke.
+1. Select **[!UICONTROL Interessenten genehmigen und registrieren]** unten rechts.
 
 Die Auswahl potenzieller Kundinnen und Kunden genehmigt keine E-Mails und sendet keine Kontaktaufnahme. Die Genehmigungs- und Eignungsanforderungen gelten für die Massenauswahl ebenso wie für einzelne Interessenten.
 
-Genehmigte E-Mails werden entsprechend den ausgewählten Tagen des ausgehenden Workflows, dem Sendefenster, der Option „Aktive Stunden“ und der Zeitzoneneinstellung gesendet. Ein Touchpoint mit null Verzögerung sendet sofort; jeder andere Touchpoint folgt seiner konfigurierten Verzögerung. Nicht genehmigte Interessenten verbleiben in **[!UICONTROL Bereit für Überprüfung]**.
+Genehmigte E-Mails werden entsprechend den ausgewählten Tagen des ausgehenden Workflows, dem Sendefenster, der Option „Aktive Stunden“ und der Zeitzoneneinstellung gesendet. Ein Touchpoint mit null Verzögerung sendet sofort; jeder andere Touchpoint folgt seiner konfigurierten Verzögerung. Interessenten, die auf Genehmigung warten, bleiben in **[!UICONTROL Prüfungs-Touchpoints]** verfügbar, gruppiert unter **[!UICONTROL Alle Prüfungen bestanden]** oder **[!UICONTROL Zur Überprüfung markiert]**. Interessenten ohne Entwürfe werden unter **[!UICONTROL Nicht generiert]** angezeigt.
 
 ## Freigeben eines ausgehenden Workflows
 
@@ -277,6 +326,7 @@ Wählen Sie bei der Registrierung eines potenziellen Kunden für einen freigegeb
 Verwenden Sie diese Filter, um freigegebene ausgehende Workflows und Ergebnisse fokussiert zu halten:
 
 * Verwenden Sie für **[!UICONTROL Engagierte Interessenten]** und **[!UICONTROL Leistung]** die Option **[!UICONTROL Registriert von]**, um Interessenten nach der Person zu filtern, die sie registriert hat. Der Filter bezieht sich standardmäßig auf die von Ihnen registrierten potenziellen Kunden.
+* Verwenden Sie auf der Registerkarte **[!UICONTROL Übersicht]** der Seite „Ausgehende Workflows“ **[!UICONTROL registriert von]**, um die Ergebnisse zu filtern. Siehe [Übersicht über ausgehende Workflows überprüfen](#review-the-outbound-workflows-overview).
 * Wählen Sie auf der Registerkarte **[!UICONTROL Durchsuchen]** mithilfe des Freigabefilters **[!UICONTROL Von mir freigegeben]**, **[!UICONTROL Für mich freigegeben]**, **[!UICONTROL Privat]** oder **[!UICONTROL Alle]**.
 
 ## KI-Antwortentwürfe überprüfen und senden
@@ -323,6 +373,29 @@ Um die Touchpoints eines laufenden ausgehenden Workflows zu ändern, duplizieren
 
 Auf der Seite **[!UICONTROL Ausgehende Workflows]** werden auf der Registerkarte **[!UICONTROL Durchsuchen]** alle ausgehenden Workflows aufgelistet, die für Sie verfügbar sind. Jede Karte zeigt das Ziel, konfigurierte Touchpoints und Leistungsmetriken. Verwenden Sie diese Ansicht, um ausgehende Workflows zu überwachen, Entwürfe zu überprüfen, Interessenten hinzuzufügen oder einen Workflow zu duplizieren.
 
+### Übersicht über ausgehende Workflows
+
+Um Ergebnisse für alle ausgehenden Workflows anzuzeigen, wählen Sie die Registerkarte **[!UICONTROL Übersicht]** auf der Seite **[!UICONTROL Ausgehende Workflows]**.
+
+![Übersicht über ausgehende Workflows mit Löschung des Filters „Registrierung nach“, um unternehmensweite Ergebnisse anzuzeigen](assets/outbound-workflows-overview.png){width="800" zoomable="yes"}
+
+Der Filter **[!UICONTROL Registriert von]** ist standardmäßig für jeden Benutzer, einschließlich Administratoren, verfügbar. Um Ergebnisse für die gesamte Organisation anzuzeigen, löschen Sie den Filter. Verwenden Sie den **[!UICONTROL Zeitraum]**, um das Reporting-Fenster auszuwählen.
+
+Die Übersicht enthält die folgenden Kacheln:
+
+* **[!UICONTROL Aktive Interessenten]**
+* **[!UICONTROL E-Mails gesendet]**
+* **[!UICONTROL E-Mail wird geöffnet]**
+* **[!UICONTROL E-Mail-Klicks]**
+* **[!UICONTROL E-Mail-Antworten]**
+* **[!UICONTROL Gebuchte Meetings]**
+
+Das Diagramm **[!UICONTROL Aktivität im Zeitverlauf]** zeigt E-Mail-Interaktionen und -Meetings, die über den ausgewählten Zeitraum gebucht wurden. **[!UICONTROL Interaktion mit Interessenten]** zeigt Interaktive, aktive und abgeschlossene Interessenten an.
+
+Die Kacheln, das Diagramm sowie die Zahlen der interaktiven und aktiven Interessenten entsprechen dem Filter **[!UICONTROL Registriert von]** und dem ausgewählten Zeitraum. **[!UICONTROL Abgeschlossene Interessenten]** sind eine Echtzeitzählung und unterliegen nicht diesen Kontrollen.
+
+Für denselben Filter und Zeitraum stimmen **[!UICONTROL Aktive Interessenten]** und **[!UICONTROL Gebuchte Besprechungen]** mit der Registerkarte **[!UICONTROL Übersicht]** in [Ausgehende Leistung](performance.md#overview-tab) überein. Für Besprechungen gebuchte Zählungen zählen Buchungen, die im ausgewählten Zeitraum getätigt wurden, und nicht Interessenten, deren aktueller Status „Besprechung gebucht“ lautet.
+
 ## E-Mail-Postausgang
 
 Der [E-Mail-Postausgang](email-outbox.md) listet die in Ihrem Namen gesendeten automatisierten E-Mails und alle Antworten auf.
@@ -346,10 +419,11 @@ Gebuchte Meetings werden über [Aktivitätssynchronisierung](integrations.md#con
 ## Best Practices für ausgehende Workflows
 
 * **Spezifisches Ziel definieren.** Zielgruppenbestimmung, Kadenz und E-Mails werden alle vom Ziel abgeleitet. Geben Sie das Ergebnis an, das der ausgehende Workflow erreichen soll.
-* **Touchpoint-Eingabeaufforderungen vor der Generierung pro Interessent abschließen.** Nach der Massengenerierung werden Änderungen normalerweise jeweils nur von einem Interessenten vorgenommen.
-* **Argumentation als Qualitätsprüfung verwenden.** Wenn das falsche Signal hervorgehoben wird oder ein relevantes Signal fehlt, bearbeiten Sie die E-Mail oder überarbeiten Sie die Touchpoint-Eingabeaufforderung und regenerieren Sie die Kadenz.
+* **Touchpoint-Eingabeaufforderungen vor der Generierung pro Interessent abschließen.** Überprüfen Sie die freigegebenen Anweisungen, bevor Sie Entwürfe generieren. Um vorhandene Entwürfe für mehrere Interessenten zu verfeinern, verwenden Sie **[!UICONTROL Umschreiben]**.
+* **Argumentation als Qualitätsprüfung verwenden.** Wenn das falsche Signal hervorgehoben wird oder ein relevantes Signal fehlt, bearbeiten Sie die E-Mail oder schreiben Sie die ausgewählten Entwürfe mit klareren Anweisungen neu.
 * **Bearbeitungs-Tool der Änderung anpassen.** Verwenden Sie direkte Bearbeitungen für Text und Ton. Verwenden Sie **[!UICONTROL Generieren mit KI]** für die Neustrukturierung oder Umgestaltung.
 * **Nur die von Ihnen geprüften Elemente genehmigen.** Erweitern Sie Touchpoints, lesen Sie den Inhalt und verfeinern Sie ihn vor der Registrierung nach Bedarf.
+* **Mit gekennzeichneten Entwürfen beginnen.** Select **[!UICONTROL zur Überprüfung markiert]** und verwendet jede **[!UICONTROL empfohlene Fehlerbehebung]**, um Probleme zu beheben. Überprüfung überspringen erst, nachdem die Entwürfe gelesen wurden und entschieden wurde, dass sie wie geschrieben versendet werden können.
 
 >[!MORELIKETHIS]
 >

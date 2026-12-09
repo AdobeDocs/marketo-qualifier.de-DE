@@ -22,9 +22,9 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '477'
+source-wordcount: '633'
 ht-degree: 0%
 ---
 
@@ -32,14 +32,16 @@ ht-degree: 0%
 
 Um ausgehende Aktivitäten und Ergebnisse in Ihrem gesamten Team zu verfolgen, wählen Sie **[!UICONTROL Ausgehende Leistung]** im linken Navigationsbereich aus. Das Dashboard hat zwei Ansichten: **[!UICONTROL Organisationsleistung]** und **[!UICONTROL Kampagnenleistung]**.
 
-![Ausgehende Leistung](assets/outbound-performance.png){width="800" zoomable="yes"}
+![Landingpage für ausgehende Leistung mit der Registerkarte „Übersicht“, die nach den Ergebnissen des aktuellen Benutzers gefiltert wurde](assets/outbound-performance-default.png){width="800" zoomable="yes"}
 
 ## Filter und Zeitraum
 
 Diese Steuerelemente gelten für alle Ansichten und Registerkarten:
 
 * **[!UICONTROL Filter]**: Um das Dashboard nach Teammitglied und Kampagne einzugrenzen, wählen Sie **[!UICONTROL Filter]** aus.
-* **[!UICONTROL Zeitraum]**: Wählen Sie ein Reporting-Fenster von 7, 15, 30, 60, 90, 180 oder 365 Tagen aus.
+* **[!UICONTROL Zeitraum]**: Select hat ein Reporting-Fenster von 7, 15, 30, 60, 90, 180 oder 365 Tagen.
+
+Die Registerkarte **[!UICONTROL Organisationsleistung]** > **[!UICONTROL Übersicht]** wird nach eigenen Ergebnissen geöffnet, wobei **[!UICONTROL Nach Teammitglied filtern]** für Sie festgelegt ist. Diese Standardeinstellung gilt für jeden Benutzer, einschließlich Administratoren. Um Ergebnisse für die gesamte Organisation anzuzeigen, öffnen Sie den Filter für Teammitglieder und wählen Sie **[!UICONTROL Alle löschen]**.
 
 ## Organisationsleistung
 
@@ -48,6 +50,12 @@ Diese Steuerelemente gelten für alle Ansichten und Registerkarten:
 ### Registerkarte „Überblick“
 
 Die Registerkarte **[!UICONTROL Übersicht]** fasst ausgehende Ergebnisse zusammen. Klicken Sie auf eines der Felder, um das Diagramm mit diesen Informationen anzuzeigen.
+
+Jede Kachel und das Diagramm **[!UICONTROL Leistungstrend]** folgen dem Filter für Teammitglieder und dem ausgewählten Zeitraum. Für denselben Filter und Zeitraum stimmen **[!UICONTROL Aktive Interessenten]** und **[!UICONTROL Gebuchte Besprechungen]** mit der Registerkarte [Übersicht auf der Seite Ausgehende Workflows](outbound-workflows.md#review-the-outbound-workflows-overview) überein. Buchte Besprechungen zählen Buchungen, die im ausgewählten Zeitraum getätigt wurden.
+
+Um aktive Interessenten und Meetings anzuzeigen, die zusammen gebucht sind, wählen Sie **[!UICONTROL Pipeline]**.
+
+![Übersicht mit ausgewählter Pipeline, Anzeige aktiver Interessenten, gebuchter Meetings und des Leistungstrends](assets/outbound-performance-overview-pipeline.png){width="800" zoomable="yes"}
 
 * **Kacheln**: Pipeline, E-Mail-Interaktion und manuelle Aktivität, jeweils mit einer Trendänderung gegenüber dem vorherigen Zeitraum.
 * **Trenddiagramm für die Leistung**: Ausgehende Leistung über den ausgewählten Zeitraum.
@@ -78,7 +86,7 @@ Die Registerkarte **[!UICONTROL Aufgaben]** meldet manuelle Kontaktaufnahme:
 
 * **KPI-Kacheln**: Aktive Interessenten, Öffnungsrate, Klickrate, Antwortrate und gebuchte Meetings. Das System zeigt standardmäßig die Öffnungs- und Klickrate an, sodass die Leistung in allen Kampagnen mit unterschiedlichem Volumen vergleichbar ist. Um stattdessen Rohzahlen anzuzeigen, wählen Sie den Umschalter aus.
 * **Trenddiagramm der Kampagnenmetriken**: Kampagnen-KPIs über den ausgewählten Zeitraum.
-* Tabelle **[!UICONTROL Kampagnen]**: E-Mail-, Meeting-, Aufruf- und LinkedIn-Nachrichtenaktivität für jede Kampagne. Um Details auf repräsentativer Ebene für eine Kampagne anzuzeigen, erweitern Sie deren Zeile.
+* Tabelle **[!UICONTROL Kampagnen]**: E-Mail-, Meeting-, Aufruf- und LinkedIn-Nachrichtenaktivität für jede Kampagne. Um alle Kampagnen in auf- oder absteigender Reihenfolge zu sortieren, wählen Sie eine beliebige Spaltenüberschrift aus. Die Sortierung umfasst alle Kampagnen, nicht nur die derzeit angezeigten. Um Details auf repräsentativer Ebene für eine Kampagne anzuzeigen, erweitern Sie deren Zeile. Erweiterte repräsentative Zeilen bleiben beim Sortieren unter ihrer Kampagne gruppiert.
 
 ## Meeting gebucht
 
