@@ -1,6 +1,6 @@
 ---
 title: Erstellen und Verwalten von ausgehenden Workflows
-description: Erfahren Sie, wie Sie in [!DNL Adobe Marketo Qualifier] KI-generierte ausgehende Workflows erstellen, freigeben, überprüfen und verwalten, um zielgesteuerte Outreach-Kadenzen auszuführen.
+description: Erfahren Sie, wie Sie ausgehende Workflows erstellen, personalisierte Touchpoint-E-Mails schreiben und in der Vorschau anzeigen und die Kontaktaufnahme in [!DNL Adobe Marketo Qualifier] überprüfen.
 feature: Agentic AI, Sales Insights, Account Journeys
 role: User
 TQID: 'https://experienceleague.adobe.com/n3FbuiM2zF9QSqaKx1bhBSdbsf-w7vEsEGjCQTBo3g4'
@@ -21,15 +21,15 @@ topic_v2:
     internal-label: Artificial intelligence
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
+source-git-commit: 92d32a16dfd0db17d152b5c50deea23c08e0c55f
 workflow-type: tm+mt
-source-wordcount: '4244'
+source-wordcount: '5279'
 ht-degree: 0%
 ---
 
 # Ausgehende Workflows
 
-Ein ausgehender Workflow ist eine zielgesteuerte Outreach-Kadenz. Definieren Sie die Zielgruppen- und Zielgruppenkriterien. KI schlägt dann eine Multi-Touch-Kadenz vor und schreibt für jeden Interessenten personalisierten E-Mail-Inhalt. Bevor Sie die Kadenz aktivieren, überprüfen und genehmigen Sie jede E-Mail.
+Ein ausgehender Workflow ist eine zielgesteuerte Outreach-Kadenz. Definieren Sie die Zielgruppen- und Zielgruppenkriterien. Die KI schlägt dann eine Multitouch-Kadenz vor. Schreiben Sie den E-Mail-Inhalt selbst, verwenden Sie von KI geschriebene Abschnitte oder kombinieren Sie beides. Bevor Sie die Kadenz aktivieren, überprüfen und genehmigen Sie jede E-Mail.
 
 Um Ihre Workflows zu durchsuchen, wählen Sie **[!UICONTROL Ausgehende Workflows]** im linken Navigationsbereich aus.
 
@@ -40,7 +40,7 @@ Ein ausgehender Workflow verbindet vier Elemente:
 * **Ziel** - Das Ergebnis, das Sie von der Kontaktaufnahme erwarten, z. B. die Buchung eines Discovery-Aufrufs oder die Erhöhung der Ereignisregistrierung.
 * **Zielgruppenfilter** - Bedingungen, die bestimmen, welche potenziellen Kunden infrage kommen.
 * **Touchpoint-Kadenz**: Die sortierte Abfolge von E-Mail-, Telefonanruf- und LinkedInMail-Schritten.
-* **Personalisierter E-Mail-Inhalt**: Von KI generierte Inhalte, die auf dem Interessentenprofil, dem Kontokontext, dem Interaktionsverlauf und den neuesten Nachrichten basieren.
+* **Personalisierter E-Mail-Inhalt**: Es wurden Kopien, Personalisierungs-Token, Datenfragen und von KI geschriebene Abschnitte korrigiert, die für jeden Interessenten aufgelöst werden.
 
 Die KI verwendet das Ziel, Zielgruppenfilter vorzuschlagen, die Kadenz zu entwerfen, Touchpoint-Eingabeaufforderungen zu entwerfen und jede generierte E-Mail zu personalisieren.
 
@@ -51,7 +51,11 @@ Die KI verwendet das Ziel, Zielgruppenfilter vorzuschlagen, die Kadenz zu entwer
 | **Ausgehender Workflow** | Eine wiederverwendbare ausgehende Aktivität, die durch ein Ziel, Zielgruppenbestimmungsfilter, Kadenz und Einstellungen definiert ist. |
 | **Ziel** | Was die Öffentlichkeitsarbeit leisten sollte. |
 | **Touchpoint** | Ein Schritt in der Kadenz (E-Mail, Telefonanruf oder LinkedInMail), geplant relativ zur Registrierung. |
-| **Touchpoint-Eingabeaufforderung** | Anweisungen, die die KI beim Generieren einer E-Mail-Betreffzeile und eines Textkörpers für einen Interessenten befolgt, einschließlich Ton, Länge, Fokus und call to action. |
+| **Touchpoint-Inhalt** | Betreff und Text, den Sie für einen E-Mail-Schritt konfigurieren, einschließlich festgelegtem Text, Personalisierungs-Token, Datenfragen und KI-Anweisungen. |
+| **Personalization-Token** | Ein Platzhalter für ein CRM- oder Marketo-Feld mit optionalem Standardtext, wenn der Interessent keinen Wert hat. |
+| **Datenfrage** | Eine Frage, deren Antwort aus den Marketo-Daten des Interessenten abgerufen und in die E-Mail eingefügt wird. |
+| **KI-Anweisung** | Anweisungen für einen bestimmten Abschnitt, den AI für jeden potenziellen Kunden schreibt, während Text außerhalb der Anweisungen unverändert bleibt. |
+| **Vorschau** | Beispiel-E-Mail, die für einen ausgewählten Interessenten generiert wird, damit Sie den Touchpoint überprüfen können, bevor Sie Interessenten hinzufügen. Bei der Vorschau wird keine E-Mail gesendet und der Interessent wird nicht registriert. |
 | **Kadenz** | Die vollständige Sequenz von Touchpoints: wie viele, in welcher Reihenfolge und an welchen Tagen. |
 | **Zielgruppenbestimmungsfilter** | Eine Bedingung, die den ausgehenden Workflow auf eine Untergruppe von potenziellen Kunden beschränkt. |
 | **Entwurf** | Eine generierte E-Mail, die noch nicht genehmigt wurde. Jeder Entwurf zeigt an, ob er alle Qualitätsprüfungen bestanden hat oder bearbeitet werden muss. |
@@ -76,7 +80,7 @@ Das Ziel definiert das beabsichtigte Ergebnis und leitet Targeting, Kadenz und E
 
 1. Um Ihr eigenes Ziel zu schreiben, wählen Sie **[!UICONTROL Von Grund auf neu beginnen]**, oder wählen Sie **[!UICONTROL Von Vorlage starten]** aus, um eine gespeicherte Vorlage zu verwenden.
 
-1. Wählen Sie eines der **[!UICONTROL empfohlenen Ziele]** aus, die zu Ihrem Unternehmen passen. Jede Empfehlung enthält eine kurze Erklärung, warum sie passt. Um das Ziel auszufüllen, wählen Sie eine Empfehlung aus. Um alle Empfehlungen zu durchsuchen, wählen Sie **[!UICONTROL Alle anzeigen]** oder geben Sie Ihr eigenes Ziel ein. Sie können auch aus der Liste **[!UICONTROL Beliebte Ziele]** auswählen.
+1. Select - Eines der **[!UICONTROL empfohlenen Ziele]** wurde für Ihr Unternehmen festgelegt. Jede Empfehlung enthält eine kurze Erklärung, warum sie passt. Um das Ziel auszufüllen, wählen Sie eine Empfehlung aus. Um alle Empfehlungen zu durchsuchen, wählen Sie **[!UICONTROL Alle anzeigen]** oder geben Sie Ihr eigenes Ziel ein. Sie können auch aus der Liste **[!UICONTROL Beliebte Ziele]** auswählen.
 1. Mit der Zielgruppenbestimmung fortfahren.
 
 Geben Sie ein spezifisches Ergebnis im Ziel an. Geben Sie beispielsweise `Book a 15-minute discovery call with marketing leaders evaluating campaign automation` anstelle von `Promote campaign automation` ein.
@@ -121,21 +125,125 @@ Wenn bereits ein anderer Mitarbeiter Kontakt mit dem Interessenten aufnimmt, zei
 
 ### Konfigurieren von Touchpoints {#step-3-generate-and-review-touchpoints}
 
-Nach der Konfiguration analysiert die KI das Ziel und die Kriterien für die Zielgruppenbestimmung, definiert die Kadenz und gibt für jeden Touchpoint eine Eingabeaufforderung aus. Die Kadenz kann E-Mail-, Telefonanruf- und LinkedInMail-Schritte umfassen.
+Nach der Konfiguration analysiert die KI das Ziel und die Zielgruppenkriterien, definiert die Kadenz und schlägt Inhalte für jeden Touchpoint vor. Die Kadenz kann E-Mail-, Telefonanruf- und LinkedInMail-Schritte umfassen.
 
-Die Touchpoints verwenden ein Sequenz-Layout, das die Reihenfolge der Schritte einfach zu scannen macht.
+Um eine E-Mail während der Workflow-Erstellung zu konfigurieren, öffnen Sie **[!UICONTROL Touchpoints]**, wählen Sie den entsprechenden Schritt in der Sequenz aus und wählen Sie **[!UICONTROL Bearbeiten]** aus. Um einen vorhandenen Workflow zu ändern, öffnen Sie **[!UICONTROL Konfigurationen]** > **[!UICONTROL Ziele und Touchpoints]** und wählen Sie den E-Mail-Schritt aus.
 
-![Touchpoints](assets/create-workflow-touchpoints.png){width="800" zoomable="yes"}
+![Touchpoint-Editor mit Betreff, fester Kopie, einem CRM-Token mit Standardtext, einer KI-Anweisung und einem Buchungslink](assets/touchpoint-editor-content.png){width="800" zoomable="yes"}
 
-Um die Eingabeaufforderung zu lesen, erweitern Sie einen E-Mail-Touchpoint. Die Eingabeaufforderung leitet die KI beim Schreiben der E-Mails jedes Interessenten, einschließlich Ton, Länge, Fokus und CTA.
+Mit dem Editor haben Sie die Kontrolle darüber, welche Teile fest bleiben und welche Teile sich bei jedem Interessenten ändern:
 
-Um ein Feld in den Betreff oder Text der E-Mail einzufügen, wählen Sie im E-Mail-Editor **[!UICONTROL Personalisieren]**. CRM- und Marketo-Token füllen die Werte des potenziellen Kunden aus, mit optionalem Fallback-Text für fehlende Werte.
+| Inhalt | Was passiert bei jedem potenziellen Kunden? |
+| --- | --- |
+| Fester Text | Deine Worte bleiben wie geschrieben. |
+| Personalization-Token | Der ausgewählte CRM- oder Marketo-Feldwert ersetzt das Token oder der Standardtext wird verwendet, wenn der Wert fehlt. |
+| Datenfrage | Die Antwort aus den Marketo-Daten des Interessenten wird in die E-Mail eingefügt. |
+| KI-Befehl | KI schreibt den markierten Abschnitt anhand Ihrer Anweisungen und des verfügbaren Interessentenkontexts. |
+| Buchungslink | Ihr konfigurierter Buchungs-Link wird mit dem von Ihnen gewählten Anzeigetext eingefügt. |
 
-Für Leads verwenden Kontakt- und Konto-Token die verknüpften Datensätze des Leads. Verwenden Sie beispielsweise ein Token für die Position des Kontaktvorgangs, um die E-Mail-Adresse eines Leads mit der Rolle des verknüpften Kontakts zu personalisieren. Die Tokenauswahl identifiziert das Quellobjekt, damit Sie Lead-, Kontakt- und Kontofelder mit demselben Namen unterscheiden können.
+Eine E-Mail ohne KI-Anweisungen ist eine statische E-Mail: Ihr Textkörper behält Ihren Text bei, mit ausgefüllten Personalisierungs-Platzhaltern. Es gibt keine separate statische E-Mail-Einstellung. Ein leeres Thema wird separat behandelt: KI schreibt für jeden Interessenten eine Betreffzeile, selbst wenn Sie den Text selbst geschrieben haben.
 
-CRM-Token für Felder, die mit einem anderen Datensatz verknüpft sind, fügen den Namen dieses Datensatzes ein, z. B. den Kampagnennamen statt der Kennung.
+Um eine interaktive Erklärung des Editors anzuzeigen, ohne den Inhalt zu ändern, erweitern Sie **[!UICONTROL Die Funktionsweise anzeigen]**.
 
-Um Ihren Buchungs-Link einzufügen, wählen Sie **[!UICONTROL Besprechungsbuchung]** aus und geben Sie den Link-Text ein. Lassen Sie den Text leer, um **[!UICONTROL Meeting buchen]** anzuzeigen. Siehe [Meeting-Buchung](#meeting-booking).
+#### Schreiben Sie Betreff und Text
+
+1. Um Ihren eigenen Betreff zu verwenden, geben Sie ihn in **[!UICONTROL Betreff]** ein.
+
+   Sie können dem Betreff Personalisierungs-Token hinzufügen. Lassen Sie das Feld leer, wenn die KI es für jeden Interessenten schreiben soll.
+
+1. Geben Sie den Textkörper ein, der unverändert bleiben soll.
+1. Verwenden Sie die Formatierungssymbolleiste, um Hervorhebungen, Listen, Ausrichtung oder Links anzuwenden.
+1. Fügen Sie Personalisierungs-Token, Datenfragen oder von KI geschriebene Abschnitte hinzu, in denen der Inhalt variieren soll.
+
+Die in den [Profileinstellungen](profile-settings.md#email-settings) konfigurierte E-Mail-Signatur wird automatisch angehängt. Vermeiden Sie es, dieselbe Signatur in jeden Touchpoint einzugeben.
+
+#### Einfügen von Personalisierungs-Token und Fallback-Text
+
+Verwenden Sie Token für Werte, die bereits in CRM oder Marketo vorhanden sind, anstatt KI zu bitten, einen Namen, einen Titel oder ein Unternehmen zu erfinden.
+
+1. Platzieren Sie den Cursor an die Stelle, an der der Wert im Betreff oder Text angezeigt werden soll.
+1. Select **[!UICONTROL personalisieren]** und dann **[!UICONTROL CRM]** oder **[!UICONTROL Marketo]** auswählen.
+1. Suchen oder durchsuchen Sie die verfügbaren Felder und wählen Sie ein Token aus.
+
+   CRM-Felder werden nach Quellobjekt gruppiert, einschließlich **[!UICONTROL Lead]**, **[!UICONTROL Kontakt]** und **[!UICONTROL Konto]**. Überprüfen Sie die Quelle, wenn mehrere Objekte Felder mit demselben Namen enthalten.
+
+1. Geben Sie zum Verarbeiten eines fehlenden Feldwerts Fallback-Text in **[!UICONTROL Standardwert]** ein und wählen Sie **[!UICONTROL Standard hinzufügen]** aus.
+
+   Verwenden Sie beispielsweise `there` als Standard für ein Vorname-Token, sodass die Begrüßung `Hello there,` lautet, wenn der Name fehlt.
+
+   ![Standardwert-Editor für ein CRM-Vorname-Token mit dort als Fallback-Text](assets/touchpoint-token-fallback.png){width="800" zoomable="yes"}
+
+1. Um das Fallback später zu ändern, wählen Sie das eingefügte Token aus, bearbeiten Sie **[!UICONTROL den Standardwert]** und wählen Sie **[!UICONTROL Aktualisieren]** aus.
+
+Sie können auch `/` in den Betreff oder Hauptteil eingeben, um die Token-Einfügung zu öffnen.
+
+Für Leads verwenden Kontakt- und Konto-Token die verknüpften Datensätze des Leads. Verwenden Sie beispielsweise ein Token für die Position des Kontaktvorgangs, um die E-Mail-Adresse eines Leads mit der Rolle des verknüpften Kontakts zu personalisieren. CRM-Token für Felder, die mit einem anderen Datensatz verknüpft sind, fügen den Namen dieses Datensatzes ein, z. B. den Kampagnennamen statt der Kennung.
+
+#### Datenfrage einfügen
+
+Verwenden Sie eine Datenfrage, wenn Sie eine Antwort über die Marketo-Aktivität des Interessenten anstelle eines einzelnen gespeicherten Felds benötigen. Fragen Sie beispielsweise nach dem letzten aussagekräftigen Engagement des Interessenten oder dem letzten besuchten Ereignis.
+
+1. Platzieren Sie den Cursor an die Stelle, an der die Antwort angezeigt werden soll, und wählen Sie **[!UICONTROL Personalisieren]** > **[!UICONTROL Marketo]**.
+
+   ![Personalisierungsmenü von Marketo mit vorgeschlagenen Datenfragen und der Option „Eigene Frage schreiben“](assets/touchpoint-marketo-questions.png){width="800" zoomable="yes"}
+
+1. Select schlägt eine Frage vor, z. B. **[!UICONTROL Zuletzt Interaktion]**, oder wählen Sie **[!UICONTROL Eigene Frage schreiben]** und geben Sie die Frage in den eingefügten Platzhalter ein.
+1. Zeigen Sie eine Vorschau des Touchpoints für potenzielle Kunden mit und ohne relevante Aktivität an, bevor Sie die Antwort für die Kontaktaufnahme verwenden.
+
+Halten Sie die umgebende Kopie für die Antwort geeignet. Eine Frage fügt eine Antwort an ihrer Position ein. Verwenden Sie stattdessen eine KI-Anweisung, wenn die KI einen vollständigen Satz oder Absatz schreiben soll.
+
+#### Hinzufügen von KI-geschriebenen Abschnitten
+
+Verwenden Sie KI-Anweisungen nur für die Teile, die für jeden Interessenten geschrieben werden müssen. Bewahren Sie den genehmigten Wortlaut außerhalb der Gebrauchsanweisung auf.
+
+1. Um eine neue Anweisung hinzuzufügen, platzieren Sie den Cursor im Textkörper und wählen Sie **[!UICONTROL Mit KI schreiben]**.
+1. Geben Sie in den hervorgehobenen Abschnitt ein, was KI schreiben soll.
+
+   Geben Sie beispielsweise `Write one brief sentence about lead qualification for a software marketing leader. Use no claims about recent activity.` ein.
+
+1. Um vorhandenen Text in eine Anweisung umzuwandeln, wählen Sie diesen Text aus und wählen Sie **[!UICONTROL Mit KI schreiben]**.
+1. Zeigen Sie eine Vorschau der E-Mail an, um sowohl den von KI geschriebenen Abschnitt als auch die feste Kopie darum zu überprüfen.
+
+Der Editor zeigt unterhalb des Textkörpers eine Anzahl von Personalisierungs-Token und KI-Anweisungen an. Verwenden Sie die Hervorhebungen und Zahlen, um zu überprüfen, ob der Text, den Sie wörtlich senden möchten, nicht als KI-Anweisung markiert wurde.
+
+Um die freigegebene Schreibanleitung anzupassen, wählen Sie **[!UICONTROL Schreibstil anpassen]** über der Sequenz und öffnen Sie dann **[!UICONTROL E-Mail-Anweisungen]** in den Profileinstellungen. Siehe [E-Mail-Zeichnungskontext](profile-settings.md#email-drafting-context).
+
+#### Buchungs-Link einfügen
+
+Konfigurieren Sie Ihren Buchungs-Link in den [Profileinstellungen](profile-settings.md#calendar-configuration), bevor Sie ihn für die Kontaktaufnahme verwenden.
+
+1. Platzieren Sie den Cursor an der gewünschten Stelle und wählen Sie **[!UICONTROL Buchungslink einfügen]**.
+1. Geben Sie unter **[!UICONTROL Anzeigen als]** den Text ein, den der Empfänger sehen soll.
+
+   Geben Sie beispielsweise `Explore lead qualification together` ein, oder lassen Sie es leer, um **[!UICONTROL eine Besprechung buchen]** zu verwenden.
+
+1. Select **[!UICONTROL Bezeichnung hinzufügen]**.
+
+Um den Text später zu ändern, wählen Sie den Platzhalter für den Buchungs-Link aus und aktualisieren Sie seine Beschriftung. Siehe [Meeting-Buchung](#meeting-booking) für das Buchungsverhalten und Tracking.
+
+#### Vorschau einer E-Mail für einen potenziellen Kunden
+
+Zeigen Sie eine Vorschau jedes E-Mail-Touchpoints an, bevor Sie potenzielle Kunden hinzufügen. In der Vorschau wird nur ein Beispiel generiert. Es wird keine E-Mail gesendet und der ausgewählte Interessent wird nicht registriert.
+
+1. Wechseln Sie im E-Mail-Schritt von **[!UICONTROL Bearbeiten]** zu **[!UICONTROL Vorschau]**.
+1. Wählen Sie neben **[!UICONTROL An]** **[!UICONTROL Quelle für Interessenten auswählen]**.
+1. Wählen Sie **[!UICONTROL Leads]**, **[!UICONTROL Kontakte]**, **[!UICONTROL Personenliste]** oder **[!UICONTROL Marketing-Highlights]** aus und wählen Sie dann einen Interessenten aus.
+1. Warten Sie, bis die Vorschau abgeschlossen ist, und überprüfen Sie dann den aufgelösten Betreff und Text.
+
+   Überprüfen Sie den festen Wortlaut, die Token-Werte, den Fallback-Text, die Datenantworten und die von KI geschriebenen Abschnitte. Vergewissern Sie sich auch, dass ein konfigurierter Buchungslink und Ihre Unterschrift wie vorgesehen angezeigt werden.
+
+   ![Abgeschlossene Touchpoint-Vorschau für einen fiktiven potenziellen Kunden mit Fallback-Begrüßung und einem von KI geschriebenen Satz](assets/touchpoint-preview-result.png){width="800" zoomable="yes"}
+
+1. Um das Ergebnis zu verfeinern, kehren Sie zu **[!UICONTROL Bearbeiten]** zurück, ändern Sie den Inhalt und wechseln Sie erneut zu **[!UICONTROL Vorschau]**.
+1. Wiederholen Sie den Vorgang mit einigen potenziellen Kunden, einschließlich Interessenten mit fehlenden Feldwerten.
+
+>[!NOTE]
+>
+>Eine Vorschau ist nicht die endgültige E-Mail, die für die Kontaktaufnahme gespeichert wurde. Abschließende E-Mails werden generiert, wenn Sie Interessenten hinzufügen. Aktualisierte Daten oder Kontext von Interessenten können den Inhalt ändern. Die Vorschau ersetzt nicht [die Überprüfung und Genehmigung der endgültigen E-Mails](#review-and-refine-generated-emails).
+
+#### Touchpoint-Verzögerung festlegen
+
+Wählen Sie unter **[!UICONTROL Senden]** **[!UICONTROL Jetzt]** ohne Wartezeit aus. Um eine Verzögerung hinzuzufügen, wählen Sie **[!UICONTROL Nach]**, geben Sie einen Betrag ein und wählen Sie **[!UICONTROL Tage]**, **[!UICONTROL Stunden]** oder **[!UICONTROL Minuten]**. Die Verzögerung bezieht sich auf die Registrierung für den ersten Touchpoint oder den Abschluss des vorherigen Touchpoints für spätere Schritte. Das Versandfenster des Workflows steuert weiterhin, wann E-Mails gesendet werden können.
 
 #### Kadenz neu erzeugen
 
@@ -145,17 +253,15 @@ Wenn die Kadenz nicht das ist, was Sie möchten, wählen Sie **[!UICONTROL Regen
 * `Lead with an executive briefing offer in the first email`
 * `Add a nurture touch focused on a relevant case study`
 
-KI schreibt die gesamte Kadenz auf Grundlage Ihrer Anweisungen um. Um einen E-Mail-Touchpoint anzupassen, bearbeiten Sie seine Eingabeaufforderung, anstatt die gesamte Kadenz neu zu generieren.
-
-Festlegen einer Touchpoint-Verzögerung in Tagen, Stunden und Minuten. Legen Sie die Tage, Stunden und Minuten auf `0` fest, um den Touchpoint ohne Wartezeit nach der Registrierung oder dem Abschluss des vorherigen Touchpoints zu senden. Verwenden Sie eine längere Verzögerung, um später Touchpoints innerhalb der Kadenz zu platzieren.
+KI schreibt die gesamte Kadenz auf Grundlage Ihrer Anweisungen um. Um einen E-Mail-Touchpoint anzupassen, bearbeiten Sie seinen Inhalt, anstatt die gesamte Kadenz neu zu erzeugen.
 
 #### Wissenszentrum in Eingabeaufforderungen verwenden
 
-Wenn Ihr Unternehmen ein [Playbook für das Wissenszentrum](admin-settings.md#knowledge-center) erstellt hat, verweisen Sie in der Eingabeaufforderung darauf. Benennen Sie das Dokument und beschreiben Sie den zu verwendenden Kontext. Geben Sie beispielsweise `Use the ABC positioning guide from the Knowledge Center and focus on the security value proposition` ein.
+Wenn Ihr Unternehmen ein [Playbook für das Wissenszentrum](admin-settings.md#knowledge-center) erstellt hat, verweisen Sie in einer KI-Anweisung darauf. Benennen Sie das Dokument und beschreiben Sie den zu verwendenden Kontext. Geben Sie beispielsweise `Use the ABC positioning guide from the Knowledge Center and focus on the security value proposition` ein.
 
-Wenn Kadenz und Eingabeaufforderungen fertig sind, fahren Sie mit den Einstellungen fort.
+Wenn Kadenz und Inhalt fertig sind, fahren Sie mit den Einstellungen fort.
 
-Verfeinern Sie die Touchpoint-Eingabeaufforderungen vor dem Generieren von E-Mails potenzieller Kundinnen und Kunden. KI verwendet diese Eingabeaufforderungen für jeden ausgewählten Interessenten.
+Verfeinern und Vorschau des Touchpoint-Inhalts vor dem Generieren von E-Mails potenzieller Kunden Für jeden ausgewählten Interessenten wird dieselbe Vorlage verwendet.
 
 ### Konfigurieren der Einstellungen für ausgehende Workflows {#step-4-configure-outbound-workflow-settings}
 
@@ -200,7 +306,7 @@ KI generiert eine personalisierte E-Mail für jeden ausgewählten Interessenten 
 
 Die Seite **[!UICONTROL Touchpoints prüfen]** zeigt den Fortschritt beim Schreiben, Überprüfen und Bewerten von Entwürfen an. Die **[!UICONTROL Generierungszusammenfassung]** zeigt an, wie viele Entwürfe von Interessenten bereit sind, während der Rest noch geschrieben wird. Das Diagramm wird mit Prüfungen ausgefüllt und die Seite wird automatisch ohne Aktualisierung aktualisiert. Um während der Generierung weiter zu arbeiten, wählen Sie **[!UICONTROL Bei Fertigstellung benachrichtigen]**.
 
-Für jeden Interessenten kombiniert die KI die Touchpoint-Eingabeaufforderung mit Personen- und Account-Daten, dem Interaktionsverlauf und den neuesten Nachrichten, um eine Betreffzeile und einen Text zu erstellen.
+Für jeden Interessenten löst Marketo Qualifier die Personalisierungs-Token und Datenfragen des Touchpoints und generiert alle von KI geschriebenen Abschnitte. KI-Anweisungen können Personen- und Kontodaten, den Interaktionsverlauf und aktuelle Nachrichten verwenden. Fester Text außerhalb dieser Anweisungen bleibt wie geschrieben.
 
 Die generierten E-Mails verwenden alle zusätzlichen Daten, die für einen Interessenten gespeichert wurden, einschließlich [benutzerdefinierter Felder, die mit dem Interessenten importiert wurden](prospects.md#build-your-prospect-list). Daher sind Entwürfe relevanter. Es gibt keine feste Liste unterstützter Felder. Neue oder benutzerdefinierte Felder funktionieren ohne zusätzliche Einrichtung. Die KI verwendet diese Daten, wenn sie relevant sind. Wenn ein Interessent keine zusätzlichen Daten hat, funktioniert die E-Mail-Generierung wie zuvor.
 
@@ -305,7 +411,7 @@ Korrigieren Sie für einen markierten Interessenten die Entwürfe vor der Genehm
 
    Verwenden Sie einzelne Kontrollkästchen oder das Kontrollkästchen Alle auswählen . Überprüfen Sie die ausgewählte Anzahl, heben Sie die Auswahl von potenziellen Kunden auf, die Sie nicht genehmigen möchten, oder löschen Sie die Auswahl und beginnen Sie erneut.
 
-1. Select **[!UICONTROL Interessenten genehmigen und registrieren]** unten rechts.
+1. Wählen Sie **[!UICONTROL Interessenten genehmigen und registrieren]** in der rechten unteren Ecke.
 
 Die Auswahl potenzieller Kundinnen und Kunden genehmigt keine E-Mails und sendet keine Kontaktaufnahme. Die Genehmigungs- und Eignungsanforderungen gelten für die Massenauswahl ebenso wie für einzelne Interessenten.
 
@@ -334,13 +440,13 @@ Verwenden Sie diese Filter, um freigegebene ausgehende Workflows und Ergebnisse 
 Wenn ein Interessent auf eine ausgehende Workflow-E-Mail antwortet, können Sie einen KI-Antwortentwurf aus der Ansicht **[!UICONTROL Interessenten, die an den Workflow beteiligt sind]**, überprüfen, bearbeiten und senden, ohne zu Aufgaben zu wechseln. Wie der Entwurf den Konversationskontext verwendet und welche Nachrichten eine persönliche Antwort benötigen, finden Sie unter [Auf einen Interessenten mit einem Agentenvorschlag antworten](tasks.md#reply-to-a-prospect-with-an-agent-suggestion).
 
 1. Öffnen Sie den ausgehenden Workflow und wählen Sie **[!UICONTROL Interaktive Interessenten]** aus.
-1. Wählen Sie den **[!UICONTROL KI-Antwortentwurf, um den]**-Tag neben einem Interessenten zu überprüfen.
+1. Select den **[!UICONTROL KI-Antwortentwurf zum Überprüfen]**-Tag neben einem Interessenten.
 
    Über das Informationssymbol des Tags wird erklärt, dass der Interessent geantwortet hat und ein Entwurf bereit ist. Den Entwurf finden Sie auch unter der E-Mail, die er beantwortet, in den Touchpoints des Interessenten mit der Beschriftung **[!UICONTROL Auf diese E-Mail antworten]**.
 
 1. Lesen Sie die Nachricht des Interessenten, die über der vorgeschlagenen Antwort erscheint.
 1. Bearbeiten Sie den Entwurf nach Bedarf.
-1. Wählen Sie **[!UICONTROL Genehmigen und senden]**, um die Antwort zu senden, oder **[!UICONTROL Antwort ablehnen]**, um sie zu verwerfen.
+1. Select **[!UICONTROL Genehmigen und senden]**, um die Antwort zu senden, oder **[!UICONTROL Antwort ablehnen]**, um sie zu verwerfen.
 
    Nach jeder Aktion wird eine Bestätigung angezeigt.
 
@@ -405,7 +511,7 @@ Der [E-Mail-Postausgang](email-outbox.md) listet die in Ihrem Namen gesendeten a
 Auf Ihrer persönlichen Buchungsseite in [!DNL Adobe Marketo Qualifier] können Interessenten die Zeit mit Ihnen planen, indem sie Öffnungszeiten aus Ihrem verbundenen Outlook- oder Google-Kalender verwenden. Die Zeiten werden in der eigenen Zeitzone des Kunden angezeigt.
 
 * **Buchungslinks**: Verbinden Sie Ihren Kalender und legen Sie Ihre Verfügbarkeit in den [Profileinstellungen](profile-settings.md#calendar-configuration) fest. Marketo Qualifier erstellt Ihren Buchungslink und fügt ihn ausgehenden Workflow-E-Mails hinzu. Sie müssen keine Zeitplan-URL erstellen, einfügen oder verwalten.
-* **Kadenz-Platzierung**: Marketo Qualifier fügt Ihren Buchungs-Link an relevanten Punkten in einer Kadenz ein. Um sie selbst zu platzieren, wählen Sie **[!UICONTROL Meeting-Buchung]** im E-Mail-Editor aus und geben Sie Ihren Link-Text ein, oder lassen Sie ihn leer, um anzuzeigen **[!UICONTROL Meeting buchen]**.
+* **Kadenz-Platzierung**: Marketo Qualifier fügt Ihren Buchungs-Link an relevanten Punkten in einer Kadenz ein. Um sie selbst zu platzieren, wählen Sie **[!UICONTROL Buchungs-Link einfügen]** im Touchpoint-Editor und geben Sie Ihren eigenen Text in **[!UICONTROL Anzeigen als]** ein, oder lassen Sie es leer, um anzuzeigen **[!UICONTROL Meeting buchen]**. Siehe [Buchungslink einfügen](#insert-your-booking-link).
 * **Buchungspause**: Wenn ein potenzieller Kunde ein Meeting bucht, beendet **[!UICONTROL die Buchungspause für ein Meeting]** weitere Folgemaßnahmen. Siehe [Schritt 4: Einstellungen für ausgehende Workflows konfigurieren](#step-4-configure-outbound-workflow-settings).
 
 Interessenten geben ihre Daten in einem kurzen Buchungsformular ein und wählen eine verfügbare Zeit aus. Die Formulardetails werden dem Interessenten in Marketo Qualifier gespeichert und an [!DNL Marketo Engage] gesendet. Nach der Buchung erhält der Interessent die in Ihrem Profil konfigurierte Bestätigungs-E-Mail. Sie können der Bestätigung einen Link für eine Microsoft Teams-Besprechung hinzufügen.
@@ -419,7 +525,8 @@ Gebuchte Meetings werden über [Aktivitätssynchronisierung](integrations.md#con
 ## Best Practices für ausgehende Workflows
 
 * **Spezifisches Ziel definieren.** Zielgruppenbestimmung, Kadenz und E-Mails werden alle vom Ziel abgeleitet. Geben Sie das Ergebnis an, das der ausgehende Workflow erreichen soll.
-* **Touchpoint-Eingabeaufforderungen vor der Generierung pro Interessent abschließen.** Überprüfen Sie die freigegebenen Anweisungen, bevor Sie Entwürfe generieren. Um vorhandene Entwürfe für mehrere Interessenten zu verfeinern, verwenden Sie **[!UICONTROL Umschreiben]**.
+* **Touchpoint-Inhalte vor der Generierung pro Interessent abschließen.** Prüfen Sie, welche Teile fest sind und welche KI-Anweisungen es gibt, bevor Sie Entwürfe erzeugen. Um vorhandene Entwürfe für mehrere Interessenten zu verfeinern, verwenden Sie **[!UICONTROL Umschreiben]**.
+* **Vorschau für jeden E-Mail-Touchpoint mit einigen potenziellen Kunden anzeigen.** Überprüfen Sie Token, Fallback-Text und von KI geschriebene Abschnitte, bevor Sie potenzielle Kunden hinzufügen, einschließlich Fällen, in denen Feldwerte oder Aktivitäten fehlen.
 * **Argumentation als Qualitätsprüfung verwenden.** Wenn das falsche Signal hervorgehoben wird oder ein relevantes Signal fehlt, bearbeiten Sie die E-Mail oder schreiben Sie die ausgewählten Entwürfe mit klareren Anweisungen neu.
 * **Bearbeitungs-Tool der Änderung anpassen.** Verwenden Sie direkte Bearbeitungen für Text und Ton. Verwenden Sie **[!UICONTROL Generieren mit KI]** für die Neustrukturierung oder Umgestaltung.
 * **Nur die von Ihnen geprüften Elemente genehmigen.** Erweitern Sie Touchpoints, lesen Sie den Inhalt und verfeinern Sie ihn vor der Registrierung nach Bedarf.

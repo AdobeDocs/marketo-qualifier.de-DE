@@ -9,9 +9,9 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1b13b182b776816186d45362d06076d94d69eb68
+source-git-commit: 92d32a16dfd0db17d152b5c50deea23c08e0c55f
 workflow-type: tm+mt
-source-wordcount: '1185'
+source-wordcount: '1228'
 ht-degree: 8%
 ---
 # [!DNL Adobe Marketo Qualifier] – Versionshinweise
@@ -20,13 +20,14 @@ ht-degree: 8%
 
 Der Veröffentlichungstermin für diese Updates ist noch festzulegen.
 
+* Schreiben Sie Touchpoint-E-Mails im neuen Editor mit fester Kopie, KI-geschriebenen Abschnitten oder beidem. Personalisieren Sie Betreffe und Textkörper mit CRM- und Marketo-Token und Fallback-Text, fügen Sie Ihren Buchungs-Link ein und zeigen Sie eine Vorschau der E-Mail für einen Interessenten an, bevor Sie Interessenten hinzufügen. [Weitere Informationen](outbound-workflows.md#step-3-generate-and-review-touchpoints).
 * Entwürfe auf der neu gestalteten Seite „Touchpoints überprüfen“ überprüfen. Ermitteln Sie, welche potenziellen Kunden alle Prüfungen bestanden haben, zur Überprüfung gekennzeichnet wurden oder nicht generiert werden konnten, und vergleichen Sie die Bewertungen in fünf Qualitätsprüfungen. Verwenden Sie spezifisches Feedback, um Entwürfe zu korrigieren, die Überprüfung zu überspringen, wenn ein Entwurf als geschrieben gilt, oder um Entwürfe für ausgewählte Interessenten neu zu schreiben. [Weitere Informationen](outbound-workflows.md#review-and-refine-generated-emails).
 * Die Registerkarten „Übersicht“ in „Ausgehende Workflows und Ausgehende Leistung“ werden für Ihre eigenen Ergebnisse geöffnet und zeigen dieselben Zahlen für „Aktive Interessenten“ und „Besprechungen gebucht“ für denselben Filter und denselben Zeitraum. Löschen Sie den Filter, um Ihre gesamte Organisation anzuzeigen. Sortieren Sie die Tabelle Kampagnen in Ausgehende Leistung nach einer beliebigen Spalte. [Weitere Informationen](performance.md#overview-tab).
 
 ## Version November 2026
 
 * Zeigen Sie Details des verknüpften Kontakts jedes Leads in der Liste Leads an, filtern Sie Leads nach Kontakt- und Kontofeldern und personalisieren Sie E-Mails an Leads mit Kontakt- und Konto-Token. [Weitere Informationen](prospects.md#show-contact-details-in-the-leads-list).
-* Wählen Sie Interessenten in großen Mengen aus, wenn Sie sie zu einem ausgehenden Workflow hinzufügen oder ihre E-Mails genehmigen. Klicken Sie bei gedrückter Umschalttaste, um einen Bereich auszuwählen, wenn Sie einen potenziellen Kunden hinzufügen. [Weitere Informationen](outbound-workflows.md#step-5-add-prospects-and-start-email-generation).
+* Interessenten aus Select werden gesammelt, wenn Sie sie zu einem ausgehenden Workflow hinzufügen oder ihre E-Mails genehmigen. Klicken Sie bei gedrückter Umschalttaste, um einen Bereich auszuwählen, wenn Sie einen potenziellen Kunden hinzufügen. [Weitere Informationen](outbound-workflows.md#step-5-add-prospects-and-start-email-generation).
 * Gebuchte Meetings, LinkedInMails und Telefonanrufe aus ausgehenden Workflows werden jetzt als Aktivitäten in [!DNL Marketo Engage] angezeigt, sodass Marketing-Fachleute sie in Smart Lists, Triggern und Berichten verwenden können. [Weitere Informationen](integrations.md#configure-activity-sync-outbound-mapping).
 * Beschreiben Sie Smart-Audience(Beta)-Konten mit Ihren eigenen CRM-Kontofeldern, einschließlich benutzerdefinierter Felder und der Auswahllistenwerte Ihres Unternehmens wie „Branche“. [Weitere Informationen](smart-audience.md#describe-and-preview-accounts).
 * Suchen Sie nach Team-Mitgliedern auf der Registerkarte E-Mails der Outbound-Leistung, um die E-Mail-Ergebnisse eines Vertreters schnell zu finden. [Weitere Informationen](performance.md#emails-tab).

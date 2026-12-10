@@ -19,9 +19,9 @@ level_v2:
 topic_v2:
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
+source-git-commit: 92d32a16dfd0db17d152b5c50deea23c08e0c55f
 workflow-type: tm+mt
-source-wordcount: '459'
+source-wordcount: '475'
 ht-degree: 2%
 ---
 
@@ -42,9 +42,9 @@ Richten Sie auf der Registerkarte **[!UICONTROL E-Mail-Einstellungen]** Ihre E-M
 
 ![E-Mail-Kontext](assets/profile-email-instructions.png)
 
-Verwenden Sie den **[!UICONTROL E-Mail-Zeichnungskontext]**, um den E-Mail-Ton, die Struktur und den Stil festzulegen, damit E-Mails konsistent sind.
+Um den Ton, die Struktur und den Stil der E-Mail einheitlich festzulegen, öffnen Sie in den Profileinstellungen die Registerkarte **[!UICONTROL E-Mail-Anweisungen]**. Sie können Profileinstellungen auch erreichen, indem Sie **[!UICONTROL Schreibstil anpassen]** über der Touchpoint-Sequenz eines ausgehenden Workflows auswählen.
 
-Schreiben Sie Ihren Kontext im Bereich **[!UICONTROL E-Mail-Zeichnungskontext]** in einfachem Markdown.
+Schreiben Sie Ihren Kontext im Bereich **[!UICONTROL E-Mail-Anweisungen]** in reinen Markdown.
 Damit können Sie Folgendes definieren:
 
 * Ton und Stimme
